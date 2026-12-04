@@ -1,0 +1,9 @@
+To start label studio on the project right away. 
+Windows Command Prompt. 
+
+C:\Users\victormtzc\.label-studio\Scripts\activate.bat
+set LABEL_STUDIO_LOCAL_FILES_SERVING_ENABLED=true
+set "LABEL_STUDIO_LOCAL_FILES_DOCUMENT_ROOT=C:\Users\Victor Hugo Martinez\Documents\EPLAN\Update 2026\Create Dataset\Check datasets"
+echo %LABEL_STUDIO_LOCAL_FILES_DOCUMENT_ROOT%
+dir "%LABEL_STUDIO_LOCAL_FILES_DOCUMENT_ROOT%\PHMI_full_dataset\images\train\EC-2-HAND_CONTROL_RELAY-F1_Rel_2017-07-28__p01.png"
+label-studio start

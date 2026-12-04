@@ -1,0 +1,57 @@
+<View>
+  <Header value="$source_pdf  -  page $page  ($split)"/>
+  <Image name="image" value="$image" zoom="true" zoomControl="true" rotateControl="false"/>
+  <RectangleLabels name="label" toName="image" strokeWidth="2" opacity="0.15">
+    <Label value="circuit_breaker" background="#E00000"/>
+    <Label value="fuse" background="#CCAD1E"/>
+    <Label value="contact_no" background="#5CCC1E"/>
+    <Label value="contact_nc" background="#1ECC6F"/>
+    <Label value="contact_changeover" background="#1E9ACC"/>
+    <Label value="relay_coil" background="#311ECC"/>
+    <Label value="safety_relay" background="#C01ECC"/>
+    <Label value="overload_relay" background="#CC1E49"/>
+    <Label value="motor_protector" background="#CC821E"/>
+    <Label value="transformer" background="#1414B4"/>
+    <Label value="inductor" background="#1ECC44"/>
+    <Label value="motor" background="#1EC4CC"/>
+    <Label value="fan" background="#1E36CC"/>
+    <Label value="light" background="#951ECC"/>
+    <Label value="pushbutton" background="#CC1E73"/>
+    <Label value="emergency_stop" background="#CC571E"/>
+    <Label value="selector_switch" background="#B1CC1E"/>
+    <Label value="limit_switch" background="#23CC1E"/>
+    <Label value="switch" background="#1ECCA8"/>
+    <Label value="solenoid" background="#1E60CC"/>
+    <Label value="surge_suppressor" background="#6A1ECC"/>
+    <Label value="power_supply" background="#CC1E9E"/>
+    <Label value="drive" background="#CC2D1E"/>
+    <Label value="plc_module" background="#CCBB1E"/>
+    <Label value="hmi" background="#4DCC1E"/>
+    <Label value="control_module" background="#1ECC7D"/>
+    <Label value="power_receptacle" background="#1E8BCC"/>
+    <Label value="ethernet_receptacle" background="#401ECC"/>
+    <Label value="terminal_block" background="#CC1EC9"/>
+    <Label value="ground" background="#CC1E3A"/>
+    <Label value="cable_BK" background="#E600C8"/>
+    <Label value="cable_BN" background="#E600C8"/>
+    <Label value="cable_RD" background="#E600C8"/>
+    <Label value="cable_OG" background="#E600C8"/>
+    <Label value="cable_YE" background="#E600C8"/>
+    <Label value="cable_GN" background="#E600C8"/>
+    <Label value="cable_BU" background="#E600C8"/>
+    <Label value="cable_VT" background="#E600C8"/>
+    <Label value="cable_GY" background="#E600C8"/>
+    <Label value="cable_WH" background="#E600C8"/>
+    <Label value="cable_PK" background="#E600C8"/>
+    <Label value="cable_GD" background="#E600C8"/>
+    <Label value="cable_TQ" background="#E600C8"/>
+    <Label value="cable_SR" background="#E600C8"/>
+    <Label value="cable_GNYE" background="#E600C8"/>
+    <Label value="cable_BKOG" background="#E600C8"/>
+    <Label value="cable_BUOG" background="#E600C8"/>
+    <Label value="cable_WHRD" background="#E600C8"/>
+    <Label value="cable_WHOG" background="#E600C8"/>
+    <Label value="cable_WHBU" background="#E600C8"/>
+    <Label value="cable_WHGN" background="#E600C8"/>
+  </RectangleLabels>
+</View>

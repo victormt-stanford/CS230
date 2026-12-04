@@ -1,0 +1,56 @@
+path: .
+train: images/train
+val: images/val
+nc: 51
+names:
+  0: circuit_breaker
+  1: fuse
+  2: contact_no
+  3: contact_nc
+  4: contact_changeover
+  5: relay_coil
+  6: safety_relay
+  7: overload_relay
+  8: motor_protector
+  9: transformer
+  10: inductor
+  11: motor
+  12: fan
+  13: light
+  14: pushbutton
+  15: emergency_stop
+  16: selector_switch
+  17: limit_switch
+  18: switch
+  19: solenoid
+  20: surge_suppressor
+  21: power_supply
+  22: drive
+  23: plc_module
+  24: hmi
+  25: control_module
+  26: power_receptacle
+  27: ethernet_receptacle
+  28: terminal_block
+  29: ground
+  30: cable_BK
+  31: cable_BN
+  32: cable_RD
+  33: cable_OG
+  34: cable_YE
+  35: cable_GN
+  36: cable_BU
+  37: cable_VT
+  38: cable_GY
+  39: cable_WH
+  40: cable_PK
+  41: cable_GD
+  42: cable_TQ
+  43: cable_SR
+  44: cable_GNYE
+  45: cable_BKOG
+  46: cable_BUOG
+  47: cable_WHRD
+  48: cable_WHOG
+  49: cable_WHBU
+  50: cable_WHGN
