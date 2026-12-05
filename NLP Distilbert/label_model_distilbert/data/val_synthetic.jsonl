@@ -1,0 +1,1000 @@
+{"text": "PR0CESS0R POWER TO EE", "entities": [], "source": "synthetic"}
+{"text": "WHBU PK", "entities": [{"start": 0, "end": 4, "label": "COLOR"}, {"start": 5, "end": 7, "label": "COLOR"}], "source": "synthetic"}
+{"text": "Z AMP", "entities": [{"start": 0, "end": 5, "label": "RATING"}], "source": "synthetic"}
+{"text": "C", "entities": [], "source": "synthetic"}
+{"text": "CONTROL TAPS", "entities": [], "source": "synthetic"}
+{"text": "#14 AWG", "entities": [{"start": 0, "end": 7, "label": "SIZE"}], "source": "synthetic"}
+{"text": "6MM2", "entities": [{"start": 0, "end": 4, "label": "SIZE"}], "source": "synthetic"}
+{"text": "104", "entities": [], "source": "synthetic"}
+{"text": "6mm2", "entities": [{"start": 0, "end": 4, "label": "SIZE"}], "source": "synthetic"}
+{"text": "OG", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "lD A", "entities": [{"start": 0, "end": 4, "label": "RATING"}], "source": "synthetic"}
+{"text": "2 AMP", "entities": [{"start": 0, "end": 5, "label": "RATING"}], "source": "synthetic"}
+{"text": "WHRD", "entities": [{"start": 0, "end": 4, "label": "COLOR"}], "source": "synthetic"}
+{"text": "PE", "entities": [], "source": "synthetic"}
+{"text": "16 mm²", "entities": [{"start": 0, "end": 6, "label": "SIZE"}], "source": "synthetic"}
+{"text": "8 AMP", "entities": [{"start": 0, "end": 5, "label": "RATING"}], "source": "synthetic"}
+{"text": "lmm²", "entities": [{"start": 0, "end": 4, "label": "SIZE"}], "source": "synthetic"}
+{"text": "PE BAR", "entities": [], "source": "synthetic"}
+{"text": "WH", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "C", "entities": [], "source": "synthetic"}
+{"text": "E119K", "entities": [{"start": 0, "end": 5, "label": "TAG"}], "source": "synthetic"}
+{"text": "16mm2 1mmZ", "entities": [{"start": 0, "end": 5, "label": "SIZE"}, {"start": 6, "end": 10, "label": "SIZE"}], "source": "synthetic"}
+{"text": "l5Z", "entities": [], "source": "synthetic"}
+{"text": "E932F2", "entities": [{"start": 0, "end": 6, "label": "TAG"}], "source": "synthetic"}
+{"text": "RD", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "E328CR2", "entities": [{"start": 0, "end": 7, "label": "TAG"}], "source": "synthetic"}
+{"text": "E348CR1", "entities": [{"start": 0, "end": 7, "label": "TAG"}], "source": "synthetic"}
+{"text": "circuit_breaker E4O0", "entities": [], "source": "synthetic"}
+{"text": "E26DF", "entities": [{"start": 0, "end": 5, "label": "TAG"}], "source": "synthetic"}
+{"text": "E144F E436DISC2", "entities": [{"start": 0, "end": 5, "label": "TAG"}, {"start": 6, "end": 15, "label": "TAG"}], "source": "synthetic"}
+{"text": "480 V", "entities": [], "source": "synthetic"}
+{"text": "1 mm²", "entities": [{"start": 0, "end": 5, "label": "SIZE"}], "source": "synthetic"}
+{"text": "C", "entities": [], "source": "synthetic"}
+{"text": "E400 4 OR 8 AMP", "entities": [{"start": 5, "end": 15, "label": "RATING"}], "source": "synthetic"}
+{"text": "BK0G WHRD", "entities": [{"start": 0, "end": 4, "label": "COLOR"}, {"start": 5, "end": 9, "label": "COLOR"}], "source": "synthetic"}
+{"text": "4MM2", "entities": [{"start": 0, "end": 4, "label": "SIZE"}], "source": "synthetic"}
+{"text": "24VDC 35mm2", "entities": [{"start": 6, "end": 11, "label": "SIZE"}], "source": "synthetic"}
+{"text": "WIRED DIRECTLY TO THE 3383L2", "entities": [{"start": 22, "end": 28, "label": "WIRE"}], "source": "synthetic"}
+{"text": "8204L2", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "breaker", "entities": [], "source": "synthetic"}
+{"text": "25 A", "entities": [{"start": 0, "end": 4, "label": "RATING"}], "source": "synthetic"}
+{"text": "10 OR 20 AMPS", "entities": [{"start": 0, "end": 13, "label": "RATING"}], "source": "synthetic"}
+{"text": "8 A", "entities": [{"start": 0, "end": 3, "label": "RATING"}], "source": "synthetic"}
+{"text": "E445DISC2", "entities": [{"start": 0, "end": 9, "label": "TAG"}], "source": "synthetic"}
+{"text": "EZ33CB2 5I31L1", "entities": [{"start": 0, "end": 7, "label": "TAG"}, {"start": 8, "end": 14, "label": "WIRE"}], "source": "synthetic"}
+{"text": "2.S mm2", "entities": [{"start": 0, "end": 7, "label": "SIZE"}], "source": "synthetic"}
+{"text": "5613L2 (MOUNTING PANEL)", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "F554CB2", "entities": [{"start": 0, "end": 7, "label": "TAG"}], "source": "synthetic"}
+{"text": "3846", "entities": [{"start": 0, "end": 4, "label": "WIRE"}], "source": "synthetic"}
+{"text": "25mm² GNYE", "entities": [{"start": 0, "end": 5, "label": "SIZE"}, {"start": 6, "end": 10, "label": "COLOR"}], "source": "synthetic"}
+{"text": "6 mm²", "entities": [{"start": 0, "end": 5, "label": "SIZE"}], "source": "synthetic"}
+{"text": "16 AMPS", "entities": [{"start": 0, "end": 7, "label": "RATING"}], "source": "synthetic"}
+{"text": "E576CB", "entities": [{"start": 0, "end": 6, "label": "TAG"}], "source": "synthetic"}
+{"text": "816ZL3", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "1.5mm²", "entities": [{"start": 0, "end": 6, "label": "SIZE"}], "source": "synthetic"}
+{"text": "1.00 PK", "entities": [{"start": 5, "end": 7, "label": "COLOR"}], "source": "synthetic"}
+{"text": "E198TS2 20 AMP", "entities": [{"start": 0, "end": 7, "label": "TAG"}, {"start": 8, "end": 14, "label": "RATING"}], "source": "synthetic"}
+{"text": "F54BCB1", "entities": [{"start": 0, "end": 7, "label": "TAG"}], "source": "synthetic"}
+{"text": "GY 35mm?", "entities": [{"start": 0, "end": 2, "label": "COLOR"}, {"start": 3, "end": 8, "label": "SIZE"}], "source": "synthetic"}
+{"text": "TO E400DISC - 3.0 KVA", "entities": [], "source": "synthetic"}
+{"text": "60 A", "entities": [{"start": 0, "end": 4, "label": "RATING"}], "source": "synthetic"}
+{"text": "14 AWG", "entities": [{"start": 0, "end": 6, "label": "SIZE"}], "source": "synthetic"}
+{"text": "OG", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "E7Z8T1", "entities": [{"start": 0, "end": 6, "label": "TAG"}], "source": "synthetic"}
+{"text": "E264F Z.5 mm2", "entities": [{"start": 0, "end": 5, "label": "TAG"}, {"start": 6, "end": 13, "label": "SIZE"}], "source": "synthetic"}
+{"text": "10 mm² TO E400DISC - 3.0 KVA", "entities": [{"start": 0, "end": 6, "label": "SIZE"}], "source": "synthetic"}
+{"text": "BU", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "9154", "entities": [{"start": 0, "end": 4, "label": "WIRE"}], "source": "synthetic"}
+{"text": "D.75 mm²", "entities": [{"start": 0, "end": 8, "label": "SIZE"}], "source": "synthetic"}
+{"text": "RD", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "E157PWS", "entities": [{"start": 0, "end": 7, "label": "TAG"}], "source": "synthetic"}
+{"text": "E362F", "entities": [{"start": 0, "end": 5, "label": "TAG"}], "source": "synthetic"}
+{"text": "PE BAR", "entities": [], "source": "synthetic"}
+{"text": "ABSENCE 0F VOLTAGE TESTER", "entities": [], "source": "synthetic"}
+{"text": "E400", "entities": [], "source": "synthetic"}
+{"text": "3394L3", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "2354L14712L3", "entities": [{"start": 0, "end": 6, "label": "WIRE"}, {"start": 6, "end": 12, "label": "WIRE"}], "source": "synthetic"}
+{"text": "4mm2", "entities": [{"start": 0, "end": 4, "label": "SIZE"}], "source": "synthetic"}
+{"text": "24VDC 14 AWG", "entities": [{"start": 6, "end": 12, "label": "SIZE"}], "source": "synthetic"}
+{"text": "F653TS1", "entities": [{"start": 0, "end": 7, "label": "TAG"}], "source": "synthetic"}
+{"text": "MOUNTED ON", "entities": [], "source": "synthetic"}
+{"text": "GN", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "4 AMPS", "entities": [{"start": 0, "end": 6, "label": "RATING"}], "source": "synthetic"}
+{"text": "40 AMP", "entities": [{"start": 0, "end": 6, "label": "RATING"}], "source": "synthetic"}
+{"text": "25 mm²", "entities": [{"start": 0, "end": 6, "label": "SIZE"}], "source": "synthetic"}
+{"text": "E750CB", "entities": [{"start": 0, "end": 6, "label": "TAG"}], "source": "synthetic"}
+{"text": "E6B4LT#10AWG", "entities": [{"start": 0, "end": 6, "label": "TAG"}, {"start": 6, "end": 12, "label": "SIZE"}], "source": "synthetic"}
+{"text": "GN 40 OR 60 AMPS", "entities": [{"start": 0, "end": 2, "label": "COLOR"}, {"start": 3, "end": 16, "label": "RATING"}], "source": "synthetic"}
+{"text": "100 AMP", "entities": [{"start": 0, "end": 7, "label": "RATING"}], "source": "synthetic"}
+{"text": "1 OR 3 AMP", "entities": [{"start": 0, "end": 10, "label": "RATING"}], "source": "synthetic"}
+{"text": "1218LZ1.0O", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "362SL1", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "4216L3", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "CSHEET", "entities": [], "source": "synthetic"}
+{"text": "3.0 KVA 0G", "entities": [{"start": 8, "end": 10, "label": "COLOR"}], "source": "synthetic"}
+{"text": "USE #14 1O0 A", "entities": [{"start": 8, "end": 13, "label": "RATING"}], "source": "synthetic"}
+{"text": "GM - STANDARD", "entities": [], "source": "synthetic"}
+{"text": "16 mm²RD", "entities": [{"start": 0, "end": 6, "label": "SIZE"}, {"start": 6, "end": 8, "label": "COLOR"}], "source": "synthetic"}
+{"text": "E959M", "entities": [{"start": 0, "end": 5, "label": "TAG"}], "source": "synthetic"}
+{"text": "16|8L1", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "4194L2", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "1mm²", "entities": [{"start": 0, "end": 4, "label": "SIZE"}], "source": "synthetic"}
+{"text": "E351 E141Ml", "entities": [{"start": 5, "end": 11, "label": "TAG"}], "source": "synthetic"}
+{"text": "BU", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "9171", "entities": [{"start": 0, "end": 4, "label": "WIRE"}], "source": "synthetic"}
+{"text": "152", "entities": [], "source": "synthetic"}
+{"text": "40 OR 60 AMP", "entities": [{"start": 0, "end": 12, "label": "RATING"}], "source": "synthetic"}
+{"text": "2233L1", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "E324T", "entities": [{"start": 0, "end": 5, "label": "TAG"}], "source": "synthetic"}
+{"text": "E677CB1", "entities": [{"start": 0, "end": 7, "label": "TAG"}], "source": "synthetic"}
+{"text": "MOUNTED ON 16 A", "entities": [{"start": 11, "end": 15, "label": "RATING"}], "source": "synthetic"}
+{"text": "8AMP", "entities": [{"start": 0, "end": 4, "label": "RATING"}], "source": "synthetic"}
+{"text": "AVT", "entities": [], "source": "synthetic"}
+{"text": "24VDC", "entities": [], "source": "synthetic"}
+{"text": "BN", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "8 AMP5", "entities": [{"start": 0, "end": 6, "label": "RATING"}], "source": "synthetic"}
+{"text": "E204DISC2", "entities": [{"start": 0, "end": 9, "label": "TAG"}], "source": "synthetic"}
+{"text": "100 AMP E992TS2", "entities": [{"start": 0, "end": 7, "label": "RATING"}, {"start": 8, "end": 15, "label": "TAG"}], "source": "synthetic"}
+{"text": "E515TS", "entities": [{"start": 0, "end": 6, "label": "TAG"}], "source": "synthetic"}
+{"text": "RD", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "1 A NOTE:", "entities": [{"start": 0, "end": 3, "label": "RATING"}], "source": "synthetic"}
+{"text": "100 AMP", "entities": [{"start": 0, "end": 7, "label": "RATING"}], "source": "synthetic"}
+{"text": "BK 1006L1", "entities": [{"start": 0, "end": 2, "label": "COLOR"}, {"start": 3, "end": 9, "label": "WIRE"}], "source": "synthetic"}
+{"text": "7Z05L1", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "16mm² 25 mm²", "entities": [{"start": 0, "end": 5, "label": "SIZE"}, {"start": 6, "end": 12, "label": "SIZE"}], "source": "synthetic"}
+{"text": "GN PK", "entities": [{"start": 0, "end": 2, "label": "COLOR"}, {"start": 3, "end": 5, "label": "COLOR"}], "source": "synthetic"}
+{"text": "GY", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "25 AMPS", "entities": [{"start": 0, "end": 7, "label": "RATING"}], "source": "synthetic"}
+{"text": "CONTROL TAPS", "entities": [], "source": "synthetic"}
+{"text": "2S mm²", "entities": [{"start": 0, "end": 6, "label": "SIZE"}], "source": "synthetic"}
+{"text": "E678DISC2", "entities": [{"start": 0, "end": 9, "label": "TAG"}], "source": "synthetic"}
+{"text": "6AMP", "entities": [{"start": 0, "end": 4, "label": "RATING"}], "source": "synthetic"}
+{"text": "F108LT2", "entities": [{"start": 0, "end": 7, "label": "TAG"}], "source": "synthetic"}
+{"text": "10 MM2", "entities": [{"start": 0, "end": 6, "label": "SIZE"}], "source": "synthetic"}
+{"text": "E383CB", "entities": [{"start": 0, "end": 6, "label": "TAG"}], "source": "synthetic"}
+{"text": "8 OR 20 AMPS", "entities": [{"start": 0, "end": 12, "label": "RATING"}], "source": "synthetic"}
+{"text": "CONTROL TAPS", "entities": [], "source": "synthetic"}
+{"text": "4mm2 E999CB", "entities": [{"start": 0, "end": 4, "label": "SIZE"}, {"start": 5, "end": 11, "label": "TAG"}], "source": "synthetic"}
+{"text": "E885CB", "entities": [{"start": 0, "end": 6, "label": "TAG"}], "source": "synthetic"}
+{"text": "OG 1 mm2", "entities": [{"start": 0, "end": 2, "label": "COLOR"}, {"start": 3, "end": 8, "label": "SIZE"}], "source": "synthetic"}
+{"text": "GNYE", "entities": [{"start": 0, "end": 4, "label": "COLOR"}], "source": "synthetic"}
+{"text": "PE BAR", "entities": [], "source": "synthetic"}
+{"text": "E451TS", "entities": [{"start": 0, "end": 6, "label": "TAG"}], "source": "synthetic"}
+{"text": "WHRD", "entities": [{"start": 0, "end": 4, "label": "COLOR"}], "source": "synthetic"}
+{"text": "2541", "entities": [{"start": 0, "end": 4, "label": "WIRE"}], "source": "synthetic"}
+{"text": "1.00", "entities": [], "source": "synthetic"}
+{"text": "2708", "entities": [{"start": 0, "end": 4, "label": "WIRE"}], "source": "synthetic"}
+{"text": "L1 CLA5S 2 WIRE ONLY.", "entities": [], "source": "synthetic"}
+{"text": "E306K1", "entities": [{"start": 0, "end": 6, "label": "TAG"}], "source": "synthetic"}
+{"text": "SHEET", "entities": [], "source": "synthetic"}
+{"text": "30 AMP", "entities": [{"start": 0, "end": 6, "label": "RATING"}], "source": "synthetic"}
+{"text": "6 OR8 AMP", "entities": [{"start": 0, "end": 9, "label": "RATING"}], "source": "synthetic"}
+{"text": "BK 1,00", "entities": [], "source": "synthetic"}
+{"text": "E950CB", "entities": [{"start": 0, "end": 6, "label": "TAG"}], "source": "synthetic"}
+{"text": "B677L3 1 AMP", "entities": [{"start": 0, "end": 6, "label": "WIRE"}, {"start": 7, "end": 12, "label": "RATING"}], "source": "synthetic"}
+{"text": "WH", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "8357L1", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "4 mm²", "entities": [{"start": 0, "end": 5, "label": "SIZE"}], "source": "synthetic"}
+{"text": "WHBU", "entities": [{"start": 0, "end": 4, "label": "COLOR"}], "source": "synthetic"}
+{"text": "E787CB2", "entities": [{"start": 0, "end": 7, "label": "TAG"}], "source": "synthetic"}
+{"text": "OG", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "E534LT", "entities": [{"start": 0, "end": 6, "label": "TAG"}], "source": "synthetic"}
+{"text": "35mm²", "entities": [{"start": 0, "end": 5, "label": "SIZE"}], "source": "synthetic"}
+{"text": "35 MM2", "entities": [{"start": 0, "end": 6, "label": "SIZE"}], "source": "synthetic"}
+{"text": "PF", "entities": [], "source": "synthetic"}
+{"text": "E376TS2 L2", "entities": [{"start": 0, "end": 7, "label": "TAG"}], "source": "synthetic"}
+{"text": "5916L3 GNYE", "entities": [{"start": 0, "end": 6, "label": "WIRE"}, {"start": 7, "end": 11, "label": "COLOR"}], "source": "synthetic"}
+{"text": "1S OR 16 A GY", "entities": [{"start": 0, "end": 10, "label": "RATING"}, {"start": 11, "end": 13, "label": "COLOR"}], "source": "synthetic"}
+{"text": "4334L3", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "E3S1 E4D5LT1", "entities": [{"start": 5, "end": 12, "label": "TAG"}], "source": "synthetic"}
+{"text": "10AMP WHRD", "entities": [{"start": 0, "end": 5, "label": "RATING"}, {"start": 6, "end": 10, "label": "COLOR"}], "source": "synthetic"}
+{"text": "PK", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "NOTF:", "entities": [], "source": "synthetic"}
+{"text": "RELEASED", "entities": [], "source": "synthetic"}
+{"text": "I00 AMPS", "entities": [{"start": 0, "end": 8, "label": "RATING"}], "source": "synthetic"}
+{"text": "BKOG", "entities": [{"start": 0, "end": 4, "label": "COLOR"}], "source": "synthetic"}
+{"text": "7570L3", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "1317L2", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "1 OR 4 AMP", "entities": [{"start": 0, "end": 10, "label": "RATING"}], "source": "synthetic"}
+{"text": "20 A 6 AMPS", "entities": [{"start": 0, "end": 4, "label": "RATING"}, {"start": 5, "end": 11, "label": "RATING"}], "source": "synthetic"}
+{"text": "BKOG", "entities": [{"start": 0, "end": 4, "label": "COLOR"}], "source": "synthetic"}
+{"text": "E15D", "entities": [], "source": "synthetic"}
+{"text": "E730K", "entities": [{"start": 0, "end": 5, "label": "TAG"}], "source": "synthetic"}
+{"text": "GN", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "S472L3", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "E561K", "entities": [{"start": 0, "end": 5, "label": "TAG"}], "source": "synthetic"}
+{"text": "E9Z1PWS", "entities": [{"start": 0, "end": 7, "label": "TAG"}], "source": "synthetic"}
+{"text": "1mm2", "entities": [{"start": 0, "end": 4, "label": "SIZE"}], "source": "synthetic"}
+{"text": "GY", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "TRANSFORMER", "entities": [], "source": "synthetic"}
+{"text": "PE", "entities": [], "source": "synthetic"}
+{"text": "E196CB1", "entities": [{"start": 0, "end": 7, "label": "TAG"}], "source": "synthetic"}
+{"text": "E760LT1", "entities": [{"start": 0, "end": 7, "label": "TAG"}], "source": "synthetic"}
+{"text": "WHRD 7738L2", "entities": [{"start": 0, "end": 4, "label": "COLOR"}, {"start": 5, "end": 11, "label": "WIRE"}], "source": "synthetic"}
+{"text": "F3S1", "entities": [], "source": "synthetic"}
+{"text": "WHBU", "entities": [{"start": 0, "end": 4, "label": "COLOR"}], "source": "synthetic"}
+{"text": "E134K2", "entities": [{"start": 0, "end": 6, "label": "TAG"}], "source": "synthetic"}
+{"text": "2.5mm²", "entities": [{"start": 0, "end": 6, "label": "SIZE"}], "source": "synthetic"}
+{"text": "AVT 2028L2", "entities": [{"start": 4, "end": 10, "label": "WIRE"}], "source": "synthetic"}
+{"text": "E342LT", "entities": [{"start": 0, "end": 6, "label": "TAG"}], "source": "synthetic"}
+{"text": "F6I1K", "entities": [{"start": 0, "end": 5, "label": "TAG"}], "source": "synthetic"}
+{"text": "0.99", "entities": [], "source": "synthetic"}
+{"text": "E150", "entities": [], "source": "synthetic"}
+{"text": "E391CB1", "entities": [{"start": 0, "end": 7, "label": "TAG"}], "source": "synthetic"}
+{"text": "2052L2", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "4 AMP", "entities": [{"start": 0, "end": 5, "label": "RATING"}], "source": "synthetic"}
+{"text": "ES65CB1", "entities": [{"start": 0, "end": 7, "label": "TAG"}], "source": "synthetic"}
+{"text": "7005", "entities": [{"start": 0, "end": 4, "label": "WIRE"}], "source": "synthetic"}
+{"text": "ABSENCE OF VOLTAGETESTFR E351", "entities": [], "source": "synthetic"}
+{"text": "E1S5C8 E716LT2", "entities": [{"start": 0, "end": 6, "label": "TAG"}, {"start": 7, "end": 14, "label": "TAG"}], "source": "synthetic"}
+{"text": "circuit_breaker", "entities": [], "source": "synthetic"}
+{"text": "F446T", "entities": [{"start": 0, "end": 5, "label": "TAG"}], "source": "synthetic"}
+{"text": "E351L3", "entities": [], "source": "synthetic"}
+{"text": "8 OR20 AMPS", "entities": [{"start": 0, "end": 11, "label": "RATING"}], "source": "synthetic"}
+{"text": "9215", "entities": [{"start": 0, "end": 4, "label": "WIRE"}], "source": "synthetic"}
+{"text": "E574CB", "entities": [{"start": 0, "end": 6, "label": "TAG"}], "source": "synthetic"}
+{"text": "WHBU", "entities": [{"start": 0, "end": 4, "label": "COLOR"}], "source": "synthetic"}
+{"text": "3 OR 6D AMPS", "entities": [{"start": 0, "end": 12, "label": "RATING"}], "source": "synthetic"}
+{"text": "E302CB2", "entities": [{"start": 0, "end": 7, "label": "TAG"}], "source": "synthetic"}
+{"text": "1.5 mm²", "entities": [{"start": 0, "end": 7, "label": "SIZE"}], "source": "synthetic"}
+{"text": "E400", "entities": [], "source": "synthetic"}
+{"text": "E796CR", "entities": [{"start": 0, "end": 6, "label": "TAG"}], "source": "synthetic"}
+{"text": "E15SCR2", "entities": [{"start": 0, "end": 7, "label": "TAG"}], "source": "synthetic"}
+{"text": "WHBU PROCE5SOR P0WER TO BE", "entities": [{"start": 0, "end": 4, "label": "COLOR"}], "source": "synthetic"}
+{"text": "15 OR 20 A", "entities": [{"start": 0, "end": 10, "label": "RATING"}], "source": "synthetic"}
+{"text": "WHOG", "entities": [{"start": 0, "end": 4, "label": "COLOR"}], "source": "synthetic"}
+{"text": "E150 5610L2", "entities": [{"start": 5, "end": 11, "label": "WIRE"}], "source": "synthetic"}
+{"text": "15 AMPS", "entities": [{"start": 0, "end": 7, "label": "RATING"}], "source": "synthetic"}
+{"text": "TO SUBPLATE", "entities": [], "source": "synthetic"}
+{"text": "PK", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "7191L3", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "WHBU", "entities": [{"start": 0, "end": 4, "label": "COLOR"}], "source": "synthetic"}
+{"text": "6 mm²", "entities": [{"start": 0, "end": 5, "label": "SIZE"}], "source": "synthetic"}
+{"text": "F289T", "entities": [{"start": 0, "end": 5, "label": "TAG"}], "source": "synthetic"}
+{"text": "BU", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "2499L3", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "100 AMP", "entities": [{"start": 0, "end": 7, "label": "RATING"}], "source": "synthetic"}
+{"text": "GY", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "WHBU 9476L3", "entities": [{"start": 0, "end": 4, "label": "COLOR"}, {"start": 5, "end": 11, "label": "WIRE"}], "source": "synthetic"}
+{"text": "16 AMPS", "entities": [{"start": 0, "end": 7, "label": "RATING"}], "source": "synthetic"}
+{"text": "80B0L3", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "8KOG E421CB", "entities": [{"start": 0, "end": 4, "label": "COLOR"}, {"start": 5, "end": 11, "label": "TAG"}], "source": "synthetic"}
+{"text": "4336L2", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "PE BAR", "entities": [], "source": "synthetic"}
+{"text": "E664T2", "entities": [{"start": 0, "end": 6, "label": "TAG"}], "source": "synthetic"}
+{"text": "E367F1", "entities": [{"start": 0, "end": 6, "label": "TAG"}], "source": "synthetic"}
+{"text": "GY", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "632ZL3", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "4mm²", "entities": [{"start": 0, "end": 4, "label": "SIZE"}], "source": "synthetic"}
+{"text": "24VDC", "entities": [], "source": "synthetic"}
+{"text": "CLASS Z WIRE ONLY.", "entities": [], "source": "synthetic"}
+{"text": "6834 F354CB2", "entities": [{"start": 0, "end": 4, "label": "WIRE"}, {"start": 5, "end": 12, "label": "TAG"}], "source": "synthetic"}
+{"text": "E310LT", "entities": [{"start": 0, "end": 6, "label": "TAG"}], "source": "synthetic"}
+{"text": "1169L3", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "VT", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "VT", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "BKOG", "entities": [{"start": 0, "end": 4, "label": "COLOR"}], "source": "synthetic"}
+{"text": "25 mm² #16 AWG", "entities": [{"start": 0, "end": 6, "label": "SIZE"}, {"start": 7, "end": 14, "label": "SIZE"}], "source": "synthetic"}
+{"text": "VT", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "100 AMP E214PW52", "entities": [{"start": 0, "end": 7, "label": "RATING"}, {"start": 8, "end": 16, "label": "TAG"}], "source": "synthetic"}
+{"text": "AVT", "entities": [], "source": "synthetic"}
+{"text": "5901L2", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "#14 AWG", "entities": [{"start": 0, "end": 7, "label": "SIZE"}], "source": "synthetic"}
+{"text": "L1", "entities": [], "source": "synthetic"}
+{"text": "4622L2 GY", "entities": [{"start": 0, "end": 6, "label": "WIRE"}, {"start": 7, "end": 9, "label": "COLOR"}], "source": "synthetic"}
+{"text": "4 A", "entities": [{"start": 0, "end": 3, "label": "RATING"}], "source": "synthetic"}
+{"text": "6 A", "entities": [{"start": 0, "end": 3, "label": "RATING"}], "source": "synthetic"}
+{"text": "4 OR 25 AMPS", "entities": [{"start": 0, "end": 12, "label": "RATING"}], "source": "synthetic"}
+{"text": "ABSENCE OF VOLTAGETFSTER", "entities": [], "source": "synthetic"}
+{"text": "#14 AWG", "entities": [{"start": 0, "end": 7, "label": "SIZE"}], "source": "synthetic"}
+{"text": "VT", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "9111L1 5464L1", "entities": [{"start": 0, "end": 6, "label": "WIRE"}, {"start": 7, "end": 13, "label": "WIRE"}], "source": "synthetic"}
+{"text": "E508DISC1", "entities": [{"start": 0, "end": 9, "label": "TAG"}], "source": "synthetic"}
+{"text": "BU", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "25 mm²", "entities": [{"start": 0, "end": 6, "label": "SIZE"}], "source": "synthetic"}
+{"text": "WH", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "BK Z499L1", "entities": [{"start": 0, "end": 2, "label": "COLOR"}, {"start": 3, "end": 9, "label": "WIRE"}], "source": "synthetic"}
+{"text": "E954FZ", "entities": [{"start": 0, "end": 6, "label": "TAG"}], "source": "synthetic"}
+{"text": "BN", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "E899TS2", "entities": [{"start": 0, "end": 7, "label": "TAG"}], "source": "synthetic"}
+{"text": "60 OR 100 AMP", "entities": [{"start": 0, "end": 13, "label": "RATING"}], "source": "synthetic"}
+{"text": "E454PWS2", "entities": [{"start": 0, "end": 8, "label": "TAG"}], "source": "synthetic"}
+{"text": "(MOUNTING PANEL)", "entities": [], "source": "synthetic"}
+{"text": "F19BPW5", "entities": [{"start": 0, "end": 7, "label": "TAG"}], "source": "synthetic"}
+{"text": "0.99", "entities": [], "source": "synthetic"}
+{"text": "WHOG", "entities": [{"start": 0, "end": 4, "label": "COLOR"}], "source": "synthetic"}
+{"text": "24VDC", "entities": [], "source": "synthetic"}
+{"text": "|.5 mm2", "entities": [{"start": 0, "end": 7, "label": "SIZE"}], "source": "synthetic"}
+{"text": "GNYE", "entities": [{"start": 0, "end": 4, "label": "COLOR"}], "source": "synthetic"}
+{"text": "E754K2", "entities": [{"start": 0, "end": 6, "label": "TAG"}], "source": "synthetic"}
+{"text": "PK E133K1", "entities": [{"start": 0, "end": 2, "label": "COLOR"}, {"start": 3, "end": 9, "label": "TAG"}], "source": "synthetic"}
+{"text": "circuit_breaker", "entities": [], "source": "synthetic"}
+{"text": "E94SCB", "entities": [{"start": 0, "end": 6, "label": "TAG"}], "source": "synthetic"}
+{"text": "I933", "entities": [{"start": 0, "end": 4, "label": "WIRE"}], "source": "synthetic"}
+{"text": "CLASS 2 WIRE ONLY. 3766L1", "entities": [{"start": 19, "end": 25, "label": "WIRE"}], "source": "synthetic"}
+{"text": "NOTE:", "entities": [], "source": "synthetic"}
+{"text": "20 AMP", "entities": [{"start": 0, "end": 6, "label": "RATING"}], "source": "synthetic"}
+{"text": "16 AMPS", "entities": [{"start": 0, "end": 7, "label": "RATING"}], "source": "synthetic"}
+{"text": "BK 1,00", "entities": [], "source": "synthetic"}
+{"text": "E989DISC GY", "entities": [{"start": 0, "end": 8, "label": "TAG"}, {"start": 9, "end": 11, "label": "COLOR"}], "source": "synthetic"}
+{"text": "PROCESSOR POWER TO BE", "entities": [], "source": "synthetic"}
+{"text": "E108F1", "entities": [{"start": 0, "end": 6, "label": "TAG"}], "source": "synthetic"}
+{"text": "4 mm²", "entities": [{"start": 0, "end": 5, "label": "SIZE"}], "source": "synthetic"}
+{"text": "1.5 mm2", "entities": [{"start": 0, "end": 7, "label": "SIZE"}], "source": "synthetic"}
+{"text": "35 MM2", "entities": [{"start": 0, "end": 6, "label": "SIZE"}], "source": "synthetic"}
+{"text": "2803L1 24VDC", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "1.5 mm2", "entities": [{"start": 0, "end": 7, "label": "SIZE"}], "source": "synthetic"}
+{"text": "B AMP 12 AWG", "entities": [{"start": 0, "end": 5, "label": "RATING"}, {"start": 6, "end": 12, "label": "SIZE"}], "source": "synthetic"}
+{"text": "18 AWG", "entities": [{"start": 0, "end": 6, "label": "SIZE"}], "source": "synthetic"}
+{"text": "BK 1,00 9739L1", "entities": [{"start": 8, "end": 14, "label": "WIRE"}], "source": "synthetic"}
+{"text": "U5E #14", "entities": [], "source": "synthetic"}
+{"text": "4 mm²", "entities": [{"start": 0, "end": 5, "label": "SIZE"}], "source": "synthetic"}
+{"text": "3 AMP WHRD", "entities": [{"start": 0, "end": 5, "label": "RATING"}, {"start": 6, "end": 10, "label": "COLOR"}], "source": "synthetic"}
+{"text": "E200TS", "entities": [{"start": 0, "end": 6, "label": "TAG"}], "source": "synthetic"}
+{"text": "8 A 4 AMP", "entities": [{"start": 0, "end": 3, "label": "RATING"}, {"start": 4, "end": 9, "label": "RATING"}], "source": "synthetic"}
+{"text": "480VGY", "entities": [{"start": 4, "end": 6, "label": "COLOR"}], "source": "synthetic"}
+{"text": "1503L2", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "EK", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "GY", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "20 AMP", "entities": [{"start": 0, "end": 6, "label": "RATING"}], "source": "synthetic"}
+{"text": "E848DISC", "entities": [{"start": 0, "end": 8, "label": "TAG"}], "source": "synthetic"}
+{"text": "2803L3", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "30 AMPS", "entities": [{"start": 0, "end": 7, "label": "RATING"}], "source": "synthetic"}
+{"text": "WH", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "3OR 15 AMPS", "entities": [{"start": 0, "end": 11, "label": "RATING"}], "source": "synthetic"}
+{"text": "GM - STANDARD", "entities": [], "source": "synthetic"}
+{"text": "VT", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "18AWG 480 V", "entities": [{"start": 0, "end": 5, "label": "SIZE"}], "source": "synthetic"}
+{"text": "GNYE", "entities": [{"start": 0, "end": 4, "label": "COLOR"}], "source": "synthetic"}
+{"text": "5470L2 E575LT", "entities": [{"start": 0, "end": 6, "label": "WIRE"}, {"start": 7, "end": 13, "label": "TAG"}], "source": "synthetic"}
+{"text": "PE", "entities": [], "source": "synthetic"}
+{"text": "F8Z4TS1", "entities": [{"start": 0, "end": 7, "label": "TAG"}], "source": "synthetic"}
+{"text": "circuit_breaker", "entities": [], "source": "synthetic"}
+{"text": "C", "entities": [], "source": "synthetic"}
+{"text": "5510L1 WH", "entities": [{"start": 0, "end": 6, "label": "WIRE"}, {"start": 7, "end": 9, "label": "COLOR"}], "source": "synthetic"}
+{"text": "2329", "entities": [{"start": 0, "end": 4, "label": "WIRE"}], "source": "synthetic"}
+{"text": "100 AMP", "entities": [{"start": 0, "end": 7, "label": "RATING"}], "source": "synthetic"}
+{"text": "1677L2 E836F", "entities": [{"start": 0, "end": 6, "label": "WIRE"}, {"start": 7, "end": 12, "label": "TAG"}], "source": "synthetic"}
+{"text": "|mm2", "entities": [{"start": 0, "end": 4, "label": "SIZE"}], "source": "synthetic"}
+{"text": "BK 1,00", "entities": [], "source": "synthetic"}
+{"text": "WHBU", "entities": [{"start": 0, "end": 4, "label": "COLOR"}], "source": "synthetic"}
+{"text": "1.5mm² VT", "entities": [{"start": 0, "end": 6, "label": "SIZE"}, {"start": 7, "end": 9, "label": "COLOR"}], "source": "synthetic"}
+{"text": "25 AMP breaker", "entities": [{"start": 0, "end": 6, "label": "RATING"}], "source": "synthetic"}
+{"text": "25 mm2", "entities": [{"start": 0, "end": 6, "label": "SIZE"}], "source": "synthetic"}
+{"text": "4mm2", "entities": [{"start": 0, "end": 4, "label": "SIZE"}], "source": "synthetic"}
+{"text": "1379L1", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "100 AMP", "entities": [{"start": 0, "end": 7, "label": "RATING"}], "source": "synthetic"}
+{"text": "10 MM2", "entities": [{"start": 0, "end": 6, "label": "SIZE"}], "source": "synthetic"}
+{"text": "2 AMPS", "entities": [{"start": 0, "end": 6, "label": "RATING"}], "source": "synthetic"}
+{"text": "1712L2 1360L1", "entities": [{"start": 0, "end": 6, "label": "WIRE"}, {"start": 7, "end": 13, "label": "WIRE"}], "source": "synthetic"}
+{"text": "CLASS2 WIREONLY.", "entities": [], "source": "synthetic"}
+{"text": "25MM2 MOUNTEDON", "entities": [{"start": 0, "end": 5, "label": "SIZE"}], "source": "synthetic"}
+{"text": "WHOG", "entities": [{"start": 0, "end": 4, "label": "COLOR"}], "source": "synthetic"}
+{"text": "25 mmZ MOUNTED ON", "entities": [{"start": 0, "end": 6, "label": "SIZE"}], "source": "synthetic"}
+{"text": "GN", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "1.5mm²", "entities": [{"start": 0, "end": 6, "label": "SIZE"}], "source": "synthetic"}
+{"text": "CLASS 2 WIRE ONLY.", "entities": [], "source": "synthetic"}
+{"text": "RD", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "breaker", "entities": [], "source": "synthetic"}
+{"text": "10O A 6491L3", "entities": [{"start": 0, "end": 5, "label": "RATING"}, {"start": 6, "end": 12, "label": "WIRE"}], "source": "synthetic"}
+{"text": "PK", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "E581T", "entities": [{"start": 0, "end": 5, "label": "TAG"}], "source": "synthetic"}
+{"text": "4 AMP", "entities": [{"start": 0, "end": 5, "label": "RATING"}], "source": "synthetic"}
+{"text": "F441DI5C", "entities": [{"start": 0, "end": 8, "label": "TAG"}], "source": "synthetic"}
+{"text": "E9Z5K 4 MM2", "entities": [{"start": 0, "end": 5, "label": "TAG"}, {"start": 6, "end": 11, "label": "SIZE"}], "source": "synthetic"}
+{"text": "VT E406LT", "entities": [{"start": 0, "end": 2, "label": "COLOR"}, {"start": 3, "end": 9, "label": "TAG"}], "source": "synthetic"}
+{"text": "1146", "entities": [{"start": 0, "end": 4, "label": "WIRE"}], "source": "synthetic"}
+{"text": "2 A", "entities": [{"start": 0, "end": 3, "label": "RATING"}], "source": "synthetic"}
+{"text": "O.99 PE", "entities": [], "source": "synthetic"}
+{"text": "1010L1 6515L2", "entities": [{"start": 0, "end": 6, "label": "WIRE"}, {"start": 7, "end": 13, "label": "WIRE"}], "source": "synthetic"}
+{"text": "PROCESSOR P0WER TOBE", "entities": [], "source": "synthetic"}
+{"text": "2.5MM2", "entities": [{"start": 0, "end": 6, "label": "SIZE"}], "source": "synthetic"}
+{"text": "16 MM2", "entities": [{"start": 0, "end": 6, "label": "SIZE"}], "source": "synthetic"}
+{"text": "6964", "entities": [{"start": 0, "end": 4, "label": "WIRE"}], "source": "synthetic"}
+{"text": "WHBU", "entities": [{"start": 0, "end": 4, "label": "COLOR"}], "source": "synthetic"}
+{"text": "25 MM2", "entities": [{"start": 0, "end": 6, "label": "SIZE"}], "source": "synthetic"}
+{"text": "5521 1157L|", "entities": [{"start": 0, "end": 4, "label": "WIRE"}, {"start": 5, "end": 11, "label": "WIRE"}], "source": "synthetic"}
+{"text": "GN", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "10 mm²", "entities": [{"start": 0, "end": 6, "label": "SIZE"}], "source": "synthetic"}
+{"text": "Z4VDC", "entities": [], "source": "synthetic"}
+{"text": "2695L3", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "10AMP", "entities": [{"start": 0, "end": 5, "label": "RATING"}], "source": "synthetic"}
+{"text": "35 mmZ", "entities": [{"start": 0, "end": 6, "label": "SIZE"}], "source": "synthetic"}
+{"text": "WHOG 8 AMP", "entities": [{"start": 0, "end": 4, "label": "COLOR"}, {"start": 5, "end": 10, "label": "RATING"}], "source": "synthetic"}
+{"text": "GM - STANDARD", "entities": [], "source": "synthetic"}
+{"text": "E595K", "entities": [{"start": 0, "end": 5, "label": "TAG"}], "source": "synthetic"}
+{"text": "GY", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "25 mm2", "entities": [{"start": 0, "end": 6, "label": "SIZE"}], "source": "synthetic"}
+{"text": "L1", "entities": [], "source": "synthetic"}
+{"text": "F972T 60 AMP", "entities": [{"start": 0, "end": 5, "label": "TAG"}, {"start": 6, "end": 12, "label": "RATING"}], "source": "synthetic"}
+{"text": "C", "entities": [], "source": "synthetic"}
+{"text": "E738CB1", "entities": [{"start": 0, "end": 7, "label": "TAG"}], "source": "synthetic"}
+{"text": "104", "entities": [], "source": "synthetic"}
+{"text": "GY", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "WHOG 8 AMP", "entities": [{"start": 0, "end": 4, "label": "COLOR"}, {"start": 5, "end": 10, "label": "RATING"}], "source": "synthetic"}
+{"text": "OG", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "EZ09PW52", "entities": [{"start": 0, "end": 8, "label": "TAG"}], "source": "synthetic"}
+{"text": "CONTR0L TAPS", "entities": [], "source": "synthetic"}
+{"text": "2.5MM2 6 AMPS", "entities": [{"start": 0, "end": 6, "label": "SIZE"}, {"start": 7, "end": 13, "label": "RATING"}], "source": "synthetic"}
+{"text": "E312LT", "entities": [{"start": 0, "end": 6, "label": "TAG"}], "source": "synthetic"}
+{"text": "10 mm²", "entities": [{"start": 0, "end": 6, "label": "SIZE"}], "source": "synthetic"}
+{"text": "16 mm2 1 mm2", "entities": [{"start": 0, "end": 6, "label": "SIZE"}, {"start": 7, "end": 12, "label": "SIZE"}], "source": "synthetic"}
+{"text": "6 AMP", "entities": [{"start": 0, "end": 5, "label": "RATING"}], "source": "synthetic"}
+{"text": "5633L2", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "SHEET", "entities": [], "source": "synthetic"}
+{"text": "0.75 mm2", "entities": [{"start": 0, "end": 8, "label": "SIZE"}], "source": "synthetic"}
+{"text": "E65OT 1951L1", "entities": [{"start": 0, "end": 5, "label": "TAG"}, {"start": 6, "end": 12, "label": "WIRE"}], "source": "synthetic"}
+{"text": "breaker", "entities": [], "source": "synthetic"}
+{"text": "60 AMP", "entities": [{"start": 0, "end": 6, "label": "RATING"}], "source": "synthetic"}
+{"text": "25 MM2", "entities": [{"start": 0, "end": 6, "label": "SIZE"}], "source": "synthetic"}
+{"text": "YE", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "100 AMPS", "entities": [{"start": 0, "end": 8, "label": "RATING"}], "source": "synthetic"}
+{"text": "60 AMP", "entities": [{"start": 0, "end": 6, "label": "RATING"}], "source": "synthetic"}
+{"text": "TRANSFORMER", "entities": [], "source": "synthetic"}
+{"text": "RD", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "L2 16mm²", "entities": [{"start": 3, "end": 8, "label": "SIZE"}], "source": "synthetic"}
+{"text": "E5S0K", "entities": [{"start": 0, "end": 5, "label": "TAG"}], "source": "synthetic"}
+{"text": "2.5mm2", "entities": [{"start": 0, "end": 6, "label": "SIZE"}], "source": "synthetic"}
+{"text": "E494CR", "entities": [{"start": 0, "end": 6, "label": "TAG"}], "source": "synthetic"}
+{"text": "PE BAR", "entities": [], "source": "synthetic"}
+{"text": "2964L3", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "25 MM2", "entities": [{"start": 0, "end": 6, "label": "SIZE"}], "source": "synthetic"}
+{"text": "GN 1MM2", "entities": [{"start": 0, "end": 2, "label": "COLOR"}, {"start": 3, "end": 7, "label": "SIZE"}], "source": "synthetic"}
+{"text": "RD", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "CONTROL TAPS E604T", "entities": [{"start": 13, "end": 18, "label": "TAG"}], "source": "synthetic"}
+{"text": "1.5 MM2 E836CR1", "entities": [{"start": 0, "end": 7, "label": "SIZE"}, {"start": 8, "end": 15, "label": "TAG"}], "source": "synthetic"}
+{"text": "1 MM2", "entities": [{"start": 0, "end": 5, "label": "SIZE"}], "source": "synthetic"}
+{"text": "3 AMP", "entities": [{"start": 0, "end": 5, "label": "RATING"}], "source": "synthetic"}
+{"text": "1S AMP", "entities": [{"start": 0, "end": 6, "label": "RATING"}], "source": "synthetic"}
+{"text": "GN104", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "1 OR I00 AMP", "entities": [{"start": 0, "end": 12, "label": "RATING"}], "source": "synthetic"}
+{"text": "8992L3", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "E298F 104", "entities": [{"start": 0, "end": 5, "label": "TAG"}], "source": "synthetic"}
+{"text": "B591L1E206CB|", "entities": [{"start": 0, "end": 6, "label": "WIRE"}, {"start": 6, "end": 13, "label": "TAG"}], "source": "synthetic"}
+{"text": "GM - STANDARD", "entities": [], "source": "synthetic"}
+{"text": "E367PWS", "entities": [{"start": 0, "end": 7, "label": "TAG"}], "source": "synthetic"}
+{"text": "GN E215PWS", "entities": [{"start": 0, "end": 2, "label": "COLOR"}, {"start": 3, "end": 10, "label": "TAG"}], "source": "synthetic"}
+{"text": "16 A", "entities": [{"start": 0, "end": 4, "label": "RATING"}], "source": "synthetic"}
+{"text": "25 OR 30 AMP", "entities": [{"start": 0, "end": 12, "label": "RATING"}], "source": "synthetic"}
+{"text": "E252LT", "entities": [{"start": 0, "end": 6, "label": "TAG"}], "source": "synthetic"}
+{"text": "L3", "entities": [], "source": "synthetic"}
+{"text": "WHOG", "entities": [{"start": 0, "end": 4, "label": "COLOR"}], "source": "synthetic"}
+{"text": "E420C82", "entities": [{"start": 0, "end": 7, "label": "TAG"}], "source": "synthetic"}
+{"text": "4 A", "entities": [{"start": 0, "end": 3, "label": "RATING"}], "source": "synthetic"}
+{"text": "4772 6O AMPS", "entities": [{"start": 0, "end": 4, "label": "WIRE"}, {"start": 5, "end": 12, "label": "RATING"}], "source": "synthetic"}
+{"text": "BK 1,00", "entities": [], "source": "synthetic"}
+{"text": "8009LZ E292CB", "entities": [{"start": 0, "end": 6, "label": "WIRE"}, {"start": 7, "end": 13, "label": "TAG"}], "source": "synthetic"}
+{"text": "L2", "entities": [], "source": "synthetic"}
+{"text": "ABSENCE OF VOLTAGE TFSTER", "entities": [], "source": "synthetic"}
+{"text": "CLASS 2 WIRE ONLY. CLASS 2 WIRE ONLY.", "entities": [], "source": "synthetic"}
+{"text": "WH", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "6 AMPS", "entities": [{"start": 0, "end": 6, "label": "RATING"}], "source": "synthetic"}
+{"text": "F351", "entities": [], "source": "synthetic"}
+{"text": "480 V", "entities": [], "source": "synthetic"}
+{"text": "10mm2 1 OR15 AMP5", "entities": [{"start": 0, "end": 5, "label": "SIZE"}, {"start": 6, "end": 17, "label": "RATING"}], "source": "synthetic"}
+{"text": "|5 AMPS", "entities": [{"start": 0, "end": 7, "label": "RATING"}], "source": "synthetic"}
+{"text": "480V", "entities": [], "source": "synthetic"}
+{"text": "C", "entities": [], "source": "synthetic"}
+{"text": "E795M", "entities": [{"start": 0, "end": 5, "label": "TAG"}], "source": "synthetic"}
+{"text": "5HEET 3S mm2", "entities": [{"start": 6, "end": 12, "label": "SIZE"}], "source": "synthetic"}
+{"text": "7059L3", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "16 AWG", "entities": [{"start": 0, "end": 6, "label": "SIZE"}], "source": "synthetic"}
+{"text": "40 AMP", "entities": [{"start": 0, "end": 6, "label": "RATING"}], "source": "synthetic"}
+{"text": "PK", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "1 AMPS E5Z6K", "entities": [{"start": 0, "end": 6, "label": "RATING"}, {"start": 7, "end": 12, "label": "TAG"}], "source": "synthetic"}
+{"text": "RELEASED 11I2L2", "entities": [{"start": 9, "end": 15, "label": "WIRE"}], "source": "synthetic"}
+{"text": "3198", "entities": [{"start": 0, "end": 4, "label": "WIRE"}], "source": "synthetic"}
+{"text": "E402TS2", "entities": [{"start": 0, "end": 7, "label": "TAG"}], "source": "synthetic"}
+{"text": "GN", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "#l4 AWG 100 AMP", "entities": [{"start": 0, "end": 7, "label": "SIZE"}, {"start": 8, "end": 15, "label": "RATING"}], "source": "synthetic"}
+{"text": "WH", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "BKOG E770CB", "entities": [{"start": 0, "end": 4, "label": "COLOR"}, {"start": 5, "end": 11, "label": "TAG"}], "source": "synthetic"}
+{"text": "7939L1", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "1.O0", "entities": [], "source": "synthetic"}
+{"text": "PE", "entities": [], "source": "synthetic"}
+{"text": "2559 0G", "entities": [{"start": 0, "end": 4, "label": "WIRE"}, {"start": 5, "end": 7, "label": "COLOR"}], "source": "synthetic"}
+{"text": "F5S3LTZ", "entities": [{"start": 0, "end": 7, "label": "TAG"}], "source": "synthetic"}
+{"text": "F285CB1 8 AMP", "entities": [{"start": 0, "end": 7, "label": "TAG"}, {"start": 8, "end": 13, "label": "RATING"}], "source": "synthetic"}
+{"text": "E326K", "entities": [{"start": 0, "end": 5, "label": "TAG"}], "source": "synthetic"}
+{"text": "BK", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "8 OR 16 AMP", "entities": [{"start": 0, "end": 11, "label": "RATING"}], "source": "synthetic"}
+{"text": "RELEASED", "entities": [], "source": "synthetic"}
+{"text": "4224L1", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "6 mm² 780IL1", "entities": [{"start": 0, "end": 5, "label": "SIZE"}, {"start": 6, "end": 12, "label": "WIRE"}], "source": "synthetic"}
+{"text": "E746F 4 mm2", "entities": [{"start": 0, "end": 5, "label": "TAG"}, {"start": 6, "end": 11, "label": "SIZE"}], "source": "synthetic"}
+{"text": "ABSENCE OF VOLTAGETESTER", "entities": [], "source": "synthetic"}
+{"text": "E533LT2", "entities": [{"start": 0, "end": 7, "label": "TAG"}], "source": "synthetic"}
+{"text": "25 A", "entities": [{"start": 0, "end": 4, "label": "RATING"}], "source": "synthetic"}
+{"text": "WH", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "WHOG", "entities": [{"start": 0, "end": 4, "label": "COLOR"}], "source": "synthetic"}
+{"text": "S788L3", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "1.5 mm² E400", "entities": [{"start": 0, "end": 7, "label": "SIZE"}], "source": "synthetic"}
+{"text": "CLASS 2 WIRE ONLY.", "entities": [], "source": "synthetic"}
+{"text": "(MOUNTING PANEL)", "entities": [], "source": "synthetic"}
+{"text": "1.5mm²", "entities": [{"start": 0, "end": 6, "label": "SIZE"}], "source": "synthetic"}
+{"text": "3050 480 V", "entities": [{"start": 0, "end": 4, "label": "WIRE"}], "source": "synthetic"}
+{"text": "PE 8AR", "entities": [], "source": "synthetic"}
+{"text": "6 MM2", "entities": [{"start": 0, "end": 5, "label": "SIZE"}], "source": "synthetic"}
+{"text": "1 0R 6 AMP E793CRl", "entities": [{"start": 0, "end": 10, "label": "RATING"}, {"start": 11, "end": 18, "label": "TAG"}], "source": "synthetic"}
+{"text": "lS 0R 20 AMPS", "entities": [{"start": 0, "end": 13, "label": "RATING"}], "source": "synthetic"}
+{"text": "1 AMP", "entities": [{"start": 0, "end": 5, "label": "RATING"}], "source": "synthetic"}
+{"text": "2.5mm2", "entities": [{"start": 0, "end": 6, "label": "SIZE"}], "source": "synthetic"}
+{"text": "4269L1", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "25 MM2", "entities": [{"start": 0, "end": 6, "label": "SIZE"}], "source": "synthetic"}
+{"text": "1.5 mm² (MOUNTING PANEL)", "entities": [{"start": 0, "end": 7, "label": "SIZE"}], "source": "synthetic"}
+{"text": "WHRD", "entities": [{"start": 0, "end": 4, "label": "COLOR"}], "source": "synthetic"}
+{"text": "0.75 mm²", "entities": [{"start": 0, "end": 8, "label": "SIZE"}], "source": "synthetic"}
+{"text": "M0UNTEDON", "entities": [], "source": "synthetic"}
+{"text": "SHEET", "entities": [], "source": "synthetic"}
+{"text": "25 mm²", "entities": [{"start": 0, "end": 6, "label": "SIZE"}], "source": "synthetic"}
+{"text": "5845L1", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "152", "entities": [], "source": "synthetic"}
+{"text": "F845D1SC2", "entities": [{"start": 0, "end": 9, "label": "TAG"}], "source": "synthetic"}
+{"text": "15 OR 40 A", "entities": [{"start": 0, "end": 10, "label": "RATING"}], "source": "synthetic"}
+{"text": "PE BAR", "entities": [], "source": "synthetic"}
+{"text": "1.5 mm²", "entities": [{"start": 0, "end": 7, "label": "SIZE"}], "source": "synthetic"}
+{"text": "10 mm2", "entities": [{"start": 0, "end": 6, "label": "SIZE"}], "source": "synthetic"}
+{"text": "6685", "entities": [{"start": 0, "end": 4, "label": "WIRE"}], "source": "synthetic"}
+{"text": "TRANSFORMER", "entities": [], "source": "synthetic"}
+{"text": "E692PW5", "entities": [{"start": 0, "end": 7, "label": "TAG"}], "source": "synthetic"}
+{"text": "7041L2", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "BK", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "4 mm² E909K", "entities": [{"start": 0, "end": 5, "label": "SIZE"}, {"start": 6, "end": 11, "label": "TAG"}], "source": "synthetic"}
+{"text": "35 mm2", "entities": [{"start": 0, "end": 6, "label": "SIZE"}], "source": "synthetic"}
+{"text": "8092L3", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "WHRD OG", "entities": [{"start": 0, "end": 4, "label": "COLOR"}, {"start": 5, "end": 7, "label": "COLOR"}], "source": "synthetic"}
+{"text": "GN", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "9O31L1", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "60 OR 100 AMPS", "entities": [{"start": 0, "end": 14, "label": "RATING"}], "source": "synthetic"}
+{"text": "8 AMPS", "entities": [{"start": 0, "end": 6, "label": "RATING"}], "source": "synthetic"}
+{"text": "GN", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "VT", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "100 A", "entities": [{"start": 0, "end": 5, "label": "RATING"}], "source": "synthetic"}
+{"text": "WHBU", "entities": [{"start": 0, "end": 4, "label": "COLOR"}], "source": "synthetic"}
+{"text": "AVT E655CR", "entities": [{"start": 4, "end": 10, "label": "TAG"}], "source": "synthetic"}
+{"text": "25 0R 40 A", "entities": [{"start": 0, "end": 10, "label": "RATING"}], "source": "synthetic"}
+{"text": "25AMPS GNYE", "entities": [{"start": 0, "end": 6, "label": "RATING"}, {"start": 7, "end": 11, "label": "COLOR"}], "source": "synthetic"}
+{"text": "PE BAR PK", "entities": [{"start": 7, "end": 9, "label": "COLOR"}], "source": "synthetic"}
+{"text": "PE", "entities": [], "source": "synthetic"}
+{"text": "3AMP E609CB", "entities": [{"start": 0, "end": 4, "label": "RATING"}, {"start": 5, "end": 11, "label": "TAG"}], "source": "synthetic"}
+{"text": "8K 1,00 circuit_breaker", "entities": [], "source": "synthetic"}
+{"text": "circuit_breaker", "entities": [], "source": "synthetic"}
+{"text": "25mm²", "entities": [{"start": 0, "end": 5, "label": "SIZE"}], "source": "synthetic"}
+{"text": "9917L2", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "7731LZ", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "20 AMP", "entities": [{"start": 0, "end": 6, "label": "RATING"}], "source": "synthetic"}
+{"text": "F404T1", "entities": [{"start": 0, "end": 6, "label": "TAG"}], "source": "synthetic"}
+{"text": "breaker", "entities": [], "source": "synthetic"}
+{"text": "C 35mm2", "entities": [{"start": 2, "end": 7, "label": "SIZE"}], "source": "synthetic"}
+{"text": "BU 60 AMP", "entities": [{"start": 0, "end": 2, "label": "COLOR"}, {"start": 3, "end": 9, "label": "RATING"}], "source": "synthetic"}
+{"text": "10 AMPS", "entities": [{"start": 0, "end": 7, "label": "RATING"}], "source": "synthetic"}
+{"text": "25 AMPS", "entities": [{"start": 0, "end": 7, "label": "RATING"}], "source": "synthetic"}
+{"text": "E646F", "entities": [{"start": 0, "end": 5, "label": "TAG"}], "source": "synthetic"}
+{"text": "2438L1", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "BU", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "3.0 KVA", "entities": [], "source": "synthetic"}
+{"text": "3034L1 100 AMP", "entities": [{"start": 0, "end": 6, "label": "WIRE"}, {"start": 7, "end": 14, "label": "RATING"}], "source": "synthetic"}
+{"text": "35 mm?", "entities": [{"start": 0, "end": 6, "label": "SIZE"}], "source": "synthetic"}
+{"text": "L2", "entities": [], "source": "synthetic"}
+{"text": "TRANSF0RMER", "entities": [], "source": "synthetic"}
+{"text": "4748L1", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "2.5mm²", "entities": [{"start": 0, "end": 6, "label": "SIZE"}], "source": "synthetic"}
+{"text": "5HEFT", "entities": [], "source": "synthetic"}
+{"text": "4876L1", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "1.00", "entities": [], "source": "synthetic"}
+{"text": "25mm²", "entities": [{"start": 0, "end": 5, "label": "SIZE"}], "source": "synthetic"}
+{"text": "BK |,00 E351", "entities": [], "source": "synthetic"}
+{"text": "WHBU", "entities": [{"start": 0, "end": 4, "label": "COLOR"}], "source": "synthetic"}
+{"text": "RD", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "1 OR 25 AMP", "entities": [{"start": 0, "end": 11, "label": "RATING"}], "source": "synthetic"}
+{"text": "WHBU", "entities": [{"start": 0, "end": 4, "label": "COLOR"}], "source": "synthetic"}
+{"text": "VT S845L2", "entities": [{"start": 0, "end": 2, "label": "COLOR"}, {"start": 3, "end": 9, "label": "WIRE"}], "source": "synthetic"}
+{"text": "#14 AWG WH", "entities": [{"start": 0, "end": 7, "label": "SIZE"}, {"start": 8, "end": 10, "label": "COLOR"}], "source": "synthetic"}
+{"text": "6 OR 6O AMPS", "entities": [{"start": 0, "end": 12, "label": "RATING"}], "source": "synthetic"}
+{"text": "10MM2", "entities": [{"start": 0, "end": 5, "label": "SIZE"}], "source": "synthetic"}
+{"text": "0.99 9172L2", "entities": [{"start": 5, "end": 11, "label": "WIRE"}], "source": "synthetic"}
+{"text": "8N", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "E647T 6 mm²", "entities": [{"start": 0, "end": 5, "label": "TAG"}, {"start": 6, "end": 11, "label": "SIZE"}], "source": "synthetic"}
+{"text": "WHBU", "entities": [{"start": 0, "end": 4, "label": "COLOR"}], "source": "synthetic"}
+{"text": "3 OR 60 AMP", "entities": [{"start": 0, "end": 11, "label": "RATING"}], "source": "synthetic"}
+{"text": "GY 4mm2", "entities": [{"start": 0, "end": 2, "label": "COLOR"}, {"start": 3, "end": 7, "label": "SIZE"}], "source": "synthetic"}
+{"text": "GN 8352L3", "entities": [{"start": 0, "end": 2, "label": "COLOR"}, {"start": 3, "end": 9, "label": "WIRE"}], "source": "synthetic"}
+{"text": "E942DISC", "entities": [{"start": 0, "end": 8, "label": "TAG"}], "source": "synthetic"}
+{"text": "E373CR2", "entities": [{"start": 0, "end": 7, "label": "TAG"}], "source": "synthetic"}
+{"text": "4140 30 A", "entities": [{"start": 0, "end": 4, "label": "WIRE"}, {"start": 5, "end": 9, "label": "RATING"}], "source": "synthetic"}
+{"text": "100 AMPS", "entities": [{"start": 0, "end": 8, "label": "RATING"}], "source": "synthetic"}
+{"text": "1 AMP", "entities": [{"start": 0, "end": 5, "label": "RATING"}], "source": "synthetic"}
+{"text": "EI72PWS", "entities": [{"start": 0, "end": 7, "label": "TAG"}], "source": "synthetic"}
+{"text": "E213CB1", "entities": [{"start": 0, "end": 7, "label": "TAG"}], "source": "synthetic"}
+{"text": "ABSENCE OF VOLTAGE TESTER", "entities": [], "source": "synthetic"}
+{"text": "OG YE", "entities": [{"start": 0, "end": 2, "label": "COLOR"}, {"start": 3, "end": 5, "label": "COLOR"}], "source": "synthetic"}
+{"text": "GNYE", "entities": [{"start": 0, "end": 4, "label": "COLOR"}], "source": "synthetic"}
+{"text": "10 mm² 25 MM2", "entities": [{"start": 0, "end": 6, "label": "SIZE"}, {"start": 7, "end": 13, "label": "SIZE"}], "source": "synthetic"}
+{"text": "2.5 mm2", "entities": [{"start": 0, "end": 7, "label": "SIZE"}], "source": "synthetic"}
+{"text": "GM - STANDARD E837M", "entities": [{"start": 14, "end": 19, "label": "TAG"}], "source": "synthetic"}
+{"text": "35 MM2", "entities": [{"start": 0, "end": 6, "label": "SIZE"}], "source": "synthetic"}
+{"text": "4 mm²", "entities": [{"start": 0, "end": 5, "label": "SIZE"}], "source": "synthetic"}
+{"text": "TO SUBPLATE", "entities": [], "source": "synthetic"}
+{"text": "8343", "entities": [{"start": 0, "end": 4, "label": "WIRE"}], "source": "synthetic"}
+{"text": "TO E400DISC - 3.0 KVA", "entities": [], "source": "synthetic"}
+{"text": "16 mm²", "entities": [{"start": 0, "end": 6, "label": "SIZE"}], "source": "synthetic"}
+{"text": "WHOG USE #14", "entities": [{"start": 0, "end": 4, "label": "COLOR"}], "source": "synthetic"}
+{"text": "SHEET", "entities": [], "source": "synthetic"}
+{"text": "B643L1", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "8N", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "4408L2 152", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "BK", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "30 AMP", "entities": [{"start": 0, "end": 6, "label": "RATING"}], "source": "synthetic"}
+{"text": "4104L3", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "E496M CONTROL TAPS", "entities": [{"start": 0, "end": 5, "label": "TAG"}], "source": "synthetic"}
+{"text": "E781CB1", "entities": [{"start": 0, "end": 7, "label": "TAG"}], "source": "synthetic"}
+{"text": "GM - STANDARD", "entities": [], "source": "synthetic"}
+{"text": "0.75 MM2", "entities": [{"start": 0, "end": 8, "label": "SIZE"}], "source": "synthetic"}
+{"text": "16 AMP", "entities": [{"start": 0, "end": 6, "label": "RATING"}], "source": "synthetic"}
+{"text": "10MM2 BU", "entities": [{"start": 0, "end": 5, "label": "SIZE"}, {"start": 6, "end": 8, "label": "COLOR"}], "source": "synthetic"}
+{"text": "T0 SUBPLATE", "entities": [], "source": "synthetic"}
+{"text": "PK", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "E351", "entities": [], "source": "synthetic"}
+{"text": "L1 1 AMP", "entities": [{"start": 3, "end": 8, "label": "RATING"}], "source": "synthetic"}
+{"text": "TO SUBPLATE", "entities": [], "source": "synthetic"}
+{"text": "4448L3", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "16 OR l00 AMP", "entities": [{"start": 0, "end": 13, "label": "RATING"}], "source": "synthetic"}
+{"text": "40 OR 10D AMP L2", "entities": [{"start": 0, "end": 13, "label": "RATING"}], "source": "synthetic"}
+{"text": "PE BAR", "entities": [], "source": "synthetic"}
+{"text": "Z027L1", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "8170L1", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "24VDC PE BAR", "entities": [], "source": "synthetic"}
+{"text": "E108F", "entities": [{"start": 0, "end": 5, "label": "TAG"}], "source": "synthetic"}
+{"text": "3 OR4 A", "entities": [{"start": 0, "end": 7, "label": "RATING"}], "source": "synthetic"}
+{"text": "0.99", "entities": [], "source": "synthetic"}
+{"text": "GN", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "60 AMPS", "entities": [{"start": 0, "end": 7, "label": "RATING"}], "source": "synthetic"}
+{"text": "20 AMP", "entities": [{"start": 0, "end": 6, "label": "RATING"}], "source": "synthetic"}
+{"text": "TO E400DISC - 3.0 KVA", "entities": [], "source": "synthetic"}
+{"text": "12 AWG", "entities": [{"start": 0, "end": 6, "label": "SIZE"}], "source": "synthetic"}
+{"text": "E351", "entities": [], "source": "synthetic"}
+{"text": "5521L2", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "OG", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "E973TS", "entities": [{"start": 0, "end": 6, "label": "TAG"}], "source": "synthetic"}
+{"text": "2943L2", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "1 mm2", "entities": [{"start": 0, "end": 5, "label": "SIZE"}], "source": "synthetic"}
+{"text": "C", "entities": [], "source": "synthetic"}
+{"text": "25AMP 2691", "entities": [{"start": 0, "end": 5, "label": "RATING"}, {"start": 6, "end": 10, "label": "WIRE"}], "source": "synthetic"}
+{"text": "E840TS1", "entities": [{"start": 0, "end": 7, "label": "TAG"}], "source": "synthetic"}
+{"text": "TRANSFORMER CLASS2 WIRE ONLY.", "entities": [], "source": "synthetic"}
+{"text": "BN", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "WH", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "E33ITS1", "entities": [{"start": 0, "end": 7, "label": "TAG"}], "source": "synthetic"}
+{"text": "2OR 6 AMP", "entities": [{"start": 0, "end": 9, "label": "RATING"}], "source": "synthetic"}
+{"text": "breakerEZ60CE", "entities": [{"start": 7, "end": 13, "label": "TAG"}], "source": "synthetic"}
+{"text": "PK", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "4366L3", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "16 mm²", "entities": [{"start": 0, "end": 6, "label": "SIZE"}], "source": "synthetic"}
+{"text": "E956TS2", "entities": [{"start": 0, "end": 7, "label": "TAG"}], "source": "synthetic"}
+{"text": "E864K2", "entities": [{"start": 0, "end": 6, "label": "TAG"}], "source": "synthetic"}
+{"text": "7B78L3", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "4 AMP", "entities": [{"start": 0, "end": 5, "label": "RATING"}], "source": "synthetic"}
+{"text": "10 mm²", "entities": [{"start": 0, "end": 6, "label": "SIZE"}], "source": "synthetic"}
+{"text": "3541", "entities": [{"start": 0, "end": 4, "label": "WIRE"}], "source": "synthetic"}
+{"text": "16MM2", "entities": [{"start": 0, "end": 5, "label": "SIZE"}], "source": "synthetic"}
+{"text": "40 AMP", "entities": [{"start": 0, "end": 6, "label": "RATING"}], "source": "synthetic"}
+{"text": "16 A", "entities": [{"start": 0, "end": 4, "label": "RATING"}], "source": "synthetic"}
+{"text": "2.5 mm²", "entities": [{"start": 0, "end": 7, "label": "SIZE"}], "source": "synthetic"}
+{"text": "E742K", "entities": [{"start": 0, "end": 5, "label": "TAG"}], "source": "synthetic"}
+{"text": "25 AMPS", "entities": [{"start": 0, "end": 7, "label": "RATING"}], "source": "synthetic"}
+{"text": "#18 AWG", "entities": [{"start": 0, "end": 7, "label": "SIZE"}], "source": "synthetic"}
+{"text": "1Z74", "entities": [{"start": 0, "end": 4, "label": "WIRE"}], "source": "synthetic"}
+{"text": "GNYE", "entities": [{"start": 0, "end": 4, "label": "COLOR"}], "source": "synthetic"}
+{"text": "F9Z2PWS", "entities": [{"start": 0, "end": 7, "label": "TAG"}], "source": "synthetic"}
+{"text": "24VDC", "entities": [], "source": "synthetic"}
+{"text": "GM - 5TANDARD", "entities": [], "source": "synthetic"}
+{"text": "6AMP", "entities": [{"start": 0, "end": 4, "label": "RATING"}], "source": "synthetic"}
+{"text": "E669CR1", "entities": [{"start": 0, "end": 7, "label": "TAG"}], "source": "synthetic"}
+{"text": "E539K", "entities": [{"start": 0, "end": 5, "label": "TAG"}], "source": "synthetic"}
+{"text": "1 mm²", "entities": [{"start": 0, "end": 5, "label": "SIZE"}], "source": "synthetic"}
+{"text": "25 OR 30 AMP", "entities": [{"start": 0, "end": 12, "label": "RATING"}], "source": "synthetic"}
+{"text": "6792L2 E520TS", "entities": [{"start": 0, "end": 6, "label": "WIRE"}, {"start": 7, "end": 13, "label": "TAG"}], "source": "synthetic"}
+{"text": "E229CB1", "entities": [{"start": 0, "end": 7, "label": "TAG"}], "source": "synthetic"}
+{"text": "1.5 mm²", "entities": [{"start": 0, "end": 7, "label": "SIZE"}], "source": "synthetic"}
+{"text": "9374 CONTROL TAPS", "entities": [{"start": 0, "end": 4, "label": "WIRE"}], "source": "synthetic"}
+{"text": "8 OR Z5 AMP", "entities": [{"start": 0, "end": 11, "label": "RATING"}], "source": "synthetic"}
+{"text": "|00 AMP", "entities": [{"start": 0, "end": 7, "label": "RATING"}], "source": "synthetic"}
+{"text": "1 mm² 7578L1", "entities": [{"start": 0, "end": 5, "label": "SIZE"}, {"start": 6, "end": 12, "label": "WIRE"}], "source": "synthetic"}
+{"text": "E747CR B86ZL3", "entities": [{"start": 0, "end": 6, "label": "TAG"}, {"start": 7, "end": 13, "label": "WIRE"}], "source": "synthetic"}
+{"text": "152", "entities": [], "source": "synthetic"}
+{"text": "CONTROL TAPS", "entities": [], "source": "synthetic"}
+{"text": "L1", "entities": [], "source": "synthetic"}
+{"text": "1D AMPS", "entities": [{"start": 0, "end": 7, "label": "RATING"}], "source": "synthetic"}
+{"text": "15 AMP", "entities": [{"start": 0, "end": 6, "label": "RATING"}], "source": "synthetic"}
+{"text": "WHRD E480CBZ", "entities": [{"start": 0, "end": 4, "label": "COLOR"}, {"start": 5, "end": 12, "label": "TAG"}], "source": "synthetic"}
+{"text": "1931L2", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "3 AMPS", "entities": [{"start": 0, "end": 6, "label": "RATING"}], "source": "synthetic"}
+{"text": "8726L3", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "WHOG", "entities": [{"start": 0, "end": 4, "label": "COLOR"}], "source": "synthetic"}
+{"text": "5233L2YF", "entities": [{"start": 0, "end": 6, "label": "WIRE"}, {"start": 6, "end": 8, "label": "COLOR"}], "source": "synthetic"}
+{"text": "E184CB1", "entities": [{"start": 0, "end": 7, "label": "TAG"}], "source": "synthetic"}
+{"text": "L3 1.5mm2", "entities": [{"start": 3, "end": 9, "label": "SIZE"}], "source": "synthetic"}
+{"text": "397|L2", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "E6Z9T USE #14", "entities": [{"start": 0, "end": 5, "label": "TAG"}], "source": "synthetic"}
+{"text": "WIRED DIRECTLY TO THE", "entities": [], "source": "synthetic"}
+{"text": "GN", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "2.S MM2", "entities": [{"start": 0, "end": 7, "label": "SIZE"}], "source": "synthetic"}
+{"text": "GNYE 6683L3", "entities": [{"start": 0, "end": 4, "label": "COLOR"}, {"start": 5, "end": 11, "label": "WIRE"}], "source": "synthetic"}
+{"text": "SHEET", "entities": [], "source": "synthetic"}
+{"text": "E351 #10 AWG", "entities": [{"start": 5, "end": 12, "label": "SIZE"}], "source": "synthetic"}
+{"text": "104", "entities": [], "source": "synthetic"}
+{"text": "GN", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "2352L3 E776PW5", "entities": [{"start": 0, "end": 6, "label": "WIRE"}, {"start": 7, "end": 14, "label": "TAG"}], "source": "synthetic"}
+{"text": "AVT", "entities": [], "source": "synthetic"}
+{"text": "E508TSl BK", "entities": [{"start": 0, "end": 7, "label": "TAG"}, {"start": 8, "end": 10, "label": "COLOR"}], "source": "synthetic"}
+{"text": "E150", "entities": [], "source": "synthetic"}
+{"text": "WHOG", "entities": [{"start": 0, "end": 4, "label": "COLOR"}], "source": "synthetic"}
+{"text": "E658CB", "entities": [{"start": 0, "end": 6, "label": "TAG"}], "source": "synthetic"}
+{"text": "2232L2", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "3977L2", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "E681PWS 0.99", "entities": [{"start": 0, "end": 7, "label": "TAG"}], "source": "synthetic"}
+{"text": "1.O0", "entities": [], "source": "synthetic"}
+{"text": "(MOUNTING PANEL)", "entities": [], "source": "synthetic"}
+{"text": "PE BAR", "entities": [], "source": "synthetic"}
+{"text": "104", "entities": [], "source": "synthetic"}
+{"text": "F633TS E545K1", "entities": [{"start": 0, "end": 6, "label": "TAG"}, {"start": 7, "end": 13, "label": "TAG"}], "source": "synthetic"}
+{"text": "E785CR26866L3", "entities": [{"start": 0, "end": 7, "label": "TAG"}, {"start": 7, "end": 13, "label": "WIRE"}], "source": "synthetic"}
+{"text": "23Z6L3 1 mm2", "entities": [{"start": 0, "end": 6, "label": "WIRE"}, {"start": 7, "end": 12, "label": "SIZE"}], "source": "synthetic"}
+{"text": "MOUNTED ON", "entities": [], "source": "synthetic"}
+{"text": "35 MM2 BN", "entities": [{"start": 0, "end": 6, "label": "SIZE"}, {"start": 7, "end": 9, "label": "COLOR"}], "source": "synthetic"}
+{"text": "211S", "entities": [{"start": 0, "end": 4, "label": "WIRE"}], "source": "synthetic"}
+{"text": "L3", "entities": [], "source": "synthetic"}
+{"text": "E351", "entities": [], "source": "synthetic"}
+{"text": "E362K", "entities": [{"start": 0, "end": 5, "label": "TAG"}], "source": "synthetic"}
+{"text": "2 OR 25AMP", "entities": [{"start": 0, "end": 10, "label": "RATING"}], "source": "synthetic"}
+{"text": "3 AMPS WHBU", "entities": [{"start": 0, "end": 6, "label": "RATING"}, {"start": 7, "end": 11, "label": "COLOR"}], "source": "synthetic"}
+{"text": "12I8L3", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "30 A", "entities": [{"start": 0, "end": 4, "label": "RATING"}], "source": "synthetic"}
+{"text": "MOUNTED ON", "entities": [], "source": "synthetic"}
+{"text": "L2", "entities": [], "source": "synthetic"}
+{"text": "0.75mm²", "entities": [{"start": 0, "end": 7, "label": "SIZE"}], "source": "synthetic"}
+{"text": "E806TS", "entities": [{"start": 0, "end": 6, "label": "TAG"}], "source": "synthetic"}
+{"text": "480V", "entities": [], "source": "synthetic"}
+{"text": "16 MM2", "entities": [{"start": 0, "end": 6, "label": "SIZE"}], "source": "synthetic"}
+{"text": "VT", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "RELFASED", "entities": [], "source": "synthetic"}
+{"text": "3 AMP", "entities": [{"start": 0, "end": 5, "label": "RATING"}], "source": "synthetic"}
+{"text": "E958DISC2 E739CR1", "entities": [{"start": 0, "end": 9, "label": "TAG"}, {"start": 10, "end": 17, "label": "TAG"}], "source": "synthetic"}
+{"text": "6 A", "entities": [{"start": 0, "end": 3, "label": "RATING"}], "source": "synthetic"}
+{"text": "4620", "entities": [{"start": 0, "end": 4, "label": "WIRE"}], "source": "synthetic"}
+{"text": "TRANSFORMFR", "entities": [], "source": "synthetic"}
+{"text": "I.5 mm²", "entities": [{"start": 0, "end": 7, "label": "SIZE"}], "source": "synthetic"}
+{"text": "2.Smm²", "entities": [{"start": 0, "end": 6, "label": "SIZE"}], "source": "synthetic"}
+{"text": "WHRD", "entities": [{"start": 0, "end": 4, "label": "COLOR"}], "source": "synthetic"}
+{"text": "2 AMP", "entities": [{"start": 0, "end": 5, "label": "RATING"}], "source": "synthetic"}
+{"text": "8628L3", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "100 AMPS", "entities": [{"start": 0, "end": 8, "label": "RATING"}], "source": "synthetic"}
+{"text": "6199L2", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "8 AMP", "entities": [{"start": 0, "end": 5, "label": "RATING"}], "source": "synthetic"}
+{"text": "GY", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "5414L1", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "25A", "entities": [{"start": 0, "end": 3, "label": "RATING"}], "source": "synthetic"}
+{"text": "16mm²", "entities": [{"start": 0, "end": 5, "label": "SIZE"}], "source": "synthetic"}
+{"text": "480 V", "entities": [], "source": "synthetic"}
+{"text": "10 A", "entities": [{"start": 0, "end": 4, "label": "RATING"}], "source": "synthetic"}
+{"text": "WHBU", "entities": [{"start": 0, "end": 4, "label": "COLOR"}], "source": "synthetic"}
+{"text": "25 mm² USE#14", "entities": [{"start": 0, "end": 6, "label": "SIZE"}], "source": "synthetic"}
+{"text": "100 AMPS", "entities": [{"start": 0, "end": 8, "label": "RATING"}], "source": "synthetic"}
+{"text": "0.99", "entities": [], "source": "synthetic"}
+{"text": "25 OR 100 AMP E485CR", "entities": [{"start": 0, "end": 13, "label": "RATING"}, {"start": 14, "end": 20, "label": "TAG"}], "source": "synthetic"}
+{"text": "OG", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "15 0R 20 AMP", "entities": [{"start": 0, "end": 12, "label": "RATING"}], "source": "synthetic"}
+{"text": "6 A E|50", "entities": [{"start": 0, "end": 3, "label": "RATING"}], "source": "synthetic"}
+{"text": "PK", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "152", "entities": [], "source": "synthetic"}
+{"text": "1.5 MM2", "entities": [{"start": 0, "end": 7, "label": "SIZE"}], "source": "synthetic"}
+{"text": "F347T2", "entities": [{"start": 0, "end": 6, "label": "TAG"}], "source": "synthetic"}
+{"text": "PROCESSOR P0WER TO BE 6 OR 40 AMP", "entities": [{"start": 22, "end": 33, "label": "RATING"}], "source": "synthetic"}
+{"text": "GY", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "25mm²", "entities": [{"start": 0, "end": 5, "label": "SIZE"}], "source": "synthetic"}
+{"text": "25 AMPS", "entities": [{"start": 0, "end": 7, "label": "RATING"}], "source": "synthetic"}
+{"text": "40 AMP", "entities": [{"start": 0, "end": 6, "label": "RATING"}], "source": "synthetic"}
+{"text": "8 AMPS", "entities": [{"start": 0, "end": 6, "label": "RATING"}], "source": "synthetic"}
+{"text": "24VDC", "entities": [], "source": "synthetic"}
+{"text": "E643F1 3.0 KVA", "entities": [{"start": 0, "end": 6, "label": "TAG"}], "source": "synthetic"}
+{"text": "1.0O", "entities": [], "source": "synthetic"}
+{"text": "E537C8", "entities": [{"start": 0, "end": 6, "label": "TAG"}], "source": "synthetic"}
+{"text": "4 AMP", "entities": [{"start": 0, "end": 5, "label": "RATING"}], "source": "synthetic"}
+{"text": "C", "entities": [], "source": "synthetic"}
+{"text": "E199C8", "entities": [{"start": 0, "end": 6, "label": "TAG"}], "source": "synthetic"}
+{"text": "4 AMP", "entities": [{"start": 0, "end": 5, "label": "RATING"}], "source": "synthetic"}
+{"text": "3.0 KVA", "entities": [], "source": "synthetic"}
+{"text": "GM - STANDARD L1", "entities": [], "source": "synthetic"}
+{"text": "TO E400DISC - 3.0KVA", "entities": [], "source": "synthetic"}
+{"text": "0.75 mm²", "entities": [{"start": 0, "end": 8, "label": "SIZE"}], "source": "synthetic"}
+{"text": "PROCESSOR POWER TO BE", "entities": [], "source": "synthetic"}
+{"text": "6 AMPS", "entities": [{"start": 0, "end": 6, "label": "RATING"}], "source": "synthetic"}
+{"text": "#18 AWG", "entities": [{"start": 0, "end": 7, "label": "SIZE"}], "source": "synthetic"}
+{"text": "8 AMPS", "entities": [{"start": 0, "end": 6, "label": "RATING"}], "source": "synthetic"}
+{"text": "GM- STANDARD 100 AMPS", "entities": [{"start": 13, "end": 21, "label": "RATING"}], "source": "synthetic"}
+{"text": "10O A L2", "entities": [{"start": 0, "end": 5, "label": "RATING"}], "source": "synthetic"}
+{"text": "CLASS 2 WIRF ONLY.", "entities": [], "source": "synthetic"}
+{"text": "E169T2", "entities": [{"start": 0, "end": 6, "label": "TAG"}], "source": "synthetic"}
+{"text": "6 AMPS WH", "entities": [{"start": 0, "end": 6, "label": "RATING"}, {"start": 7, "end": 9, "label": "COLOR"}], "source": "synthetic"}
+{"text": "35 mm² 30Z1", "entities": [{"start": 0, "end": 6, "label": "SIZE"}, {"start": 7, "end": 11, "label": "WIRE"}], "source": "synthetic"}
+{"text": "NOTE:", "entities": [], "source": "synthetic"}
+{"text": "E570CB1", "entities": [{"start": 0, "end": 7, "label": "TAG"}], "source": "synthetic"}
+{"text": "GM - STANDARD", "entities": [], "source": "synthetic"}
+{"text": "BK1,00", "entities": [], "source": "synthetic"}
+{"text": "6mm²", "entities": [{"start": 0, "end": 4, "label": "SIZE"}], "source": "synthetic"}
+{"text": "L1", "entities": [], "source": "synthetic"}
+{"text": "USE #|4 0.75 mm²", "entities": [{"start": 8, "end": 16, "label": "SIZE"}], "source": "synthetic"}
+{"text": "E400", "entities": [], "source": "synthetic"}
+{"text": "1.00", "entities": [], "source": "synthetic"}
+{"text": "#1D AWG", "entities": [{"start": 0, "end": 7, "label": "SIZE"}], "source": "synthetic"}
+{"text": "30 A", "entities": [{"start": 0, "end": 4, "label": "RATING"}], "source": "synthetic"}
+{"text": "7974L1", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "1 AMPS", "entities": [{"start": 0, "end": 6, "label": "RATING"}], "source": "synthetic"}
+{"text": "YE", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "5152L3", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "104 F608K", "entities": [{"start": 4, "end": 9, "label": "TAG"}], "source": "synthetic"}
+{"text": "circuit_breaker", "entities": [], "source": "synthetic"}
+{"text": "E571CB2 TO 5UBPLATE", "entities": [{"start": 0, "end": 7, "label": "TAG"}], "source": "synthetic"}
+{"text": "4MM2 4 AMP", "entities": [{"start": 0, "end": 4, "label": "SIZE"}, {"start": 5, "end": 10, "label": "RATING"}], "source": "synthetic"}
+{"text": "15 AMP", "entities": [{"start": 0, "end": 6, "label": "RATING"}], "source": "synthetic"}
+{"text": "ES29T 6 mm²", "entities": [{"start": 0, "end": 5, "label": "TAG"}, {"start": 6, "end": 11, "label": "SIZE"}], "source": "synthetic"}
+{"text": "L2", "entities": [], "source": "synthetic"}
+{"text": "8 AMP", "entities": [{"start": 0, "end": 5, "label": "RATING"}], "source": "synthetic"}
+{"text": "15 AMP 1mm²", "entities": [{"start": 0, "end": 6, "label": "RATING"}, {"start": 7, "end": 11, "label": "SIZE"}], "source": "synthetic"}
+{"text": "TRANSFORMER PROCESSOR POWER TO BE", "entities": [], "source": "synthetic"}
+{"text": "|6 MM2", "entities": [{"start": 0, "end": 6, "label": "SIZE"}], "source": "synthetic"}
+{"text": "18 AWG", "entities": [{"start": 0, "end": 6, "label": "SIZE"}], "source": "synthetic"}
+{"text": "E341CB", "entities": [{"start": 0, "end": 6, "label": "TAG"}], "source": "synthetic"}
+{"text": "2868LZ C", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "TOE400DISC -3.0 KVA 55O4", "entities": [{"start": 20, "end": 24, "label": "WIRE"}], "source": "synthetic"}
+{"text": "BU", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "WHBU", "entities": [{"start": 0, "end": 4, "label": "COLOR"}], "source": "synthetic"}
+{"text": "10 OR 40 A", "entities": [{"start": 0, "end": 10, "label": "RATING"}], "source": "synthetic"}
+{"text": "YE", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "E89ZK", "entities": [{"start": 0, "end": 5, "label": "TAG"}], "source": "synthetic"}
+{"text": "9749L2", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "9765L3", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "GM - STANDARD", "entities": [], "source": "synthetic"}
+{"text": "16 OR 30 AMP", "entities": [{"start": 0, "end": 12, "label": "RATING"}], "source": "synthetic"}
+{"text": "35mm2", "entities": [{"start": 0, "end": 5, "label": "SIZE"}], "source": "synthetic"}
+{"text": "4806L2", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "4262L1", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "E345TS210 mm2", "entities": [{"start": 0, "end": 7, "label": "TAG"}, {"start": 7, "end": 13, "label": "SIZE"}], "source": "synthetic"}
+{"text": "1.5 mm² 6 OR 40 AMP", "entities": [{"start": 0, "end": 7, "label": "SIZE"}, {"start": 8, "end": 19, "label": "RATING"}], "source": "synthetic"}
+{"text": "LZ", "entities": [], "source": "synthetic"}
+{"text": "WlRFD DIRECTLY TOTHE WH", "entities": [{"start": 21, "end": 23, "label": "COLOR"}], "source": "synthetic"}
+{"text": "E35|", "entities": [], "source": "synthetic"}
+{"text": "PE", "entities": [], "source": "synthetic"}
+{"text": "4177Ll", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "BK 1,00 | MM2", "entities": [{"start": 8, "end": 13, "label": "SIZE"}], "source": "synthetic"}
+{"text": "PK", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "E966CR2 PFBAR", "entities": [{"start": 0, "end": 7, "label": "TAG"}], "source": "synthetic"}
+{"text": "E351", "entities": [], "source": "synthetic"}
+{"text": "MOUNTED ON", "entities": [], "source": "synthetic"}
+{"text": "46|7L3", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "9494L1", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "6 mm2", "entities": [{"start": 0, "end": 5, "label": "SIZE"}], "source": "synthetic"}
+{"text": "GNYE", "entities": [{"start": 0, "end": 2, "label": "COLOR"}, {"start": 2, "end": 4, "label": "COLOR"}], "source": "synthetic"}
+{"text": "(MOUNTING PANFL) TRANSFORMER", "entities": [], "source": "synthetic"}
+{"text": "L3", "entities": [], "source": "synthetic"}
+{"text": "WHRD", "entities": [{"start": 0, "end": 4, "label": "COLOR"}], "source": "synthetic"}
+{"text": "2S mm²", "entities": [{"start": 0, "end": 6, "label": "SIZE"}], "source": "synthetic"}
+{"text": "3 AMP", "entities": [{"start": 0, "end": 5, "label": "RATING"}], "source": "synthetic"}
+{"text": "16 mm2 TO SUBPLATE", "entities": [{"start": 0, "end": 6, "label": "SIZE"}], "source": "synthetic"}
+{"text": "AVT", "entities": [], "source": "synthetic"}
+{"text": "8783L2", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "4204L2", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "L3", "entities": [], "source": "synthetic"}
+{"text": "WH", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "10 mm²", "entities": [{"start": 0, "end": 6, "label": "SIZE"}], "source": "synthetic"}
+{"text": "(M0UNTING PANEL)", "entities": [], "source": "synthetic"}
+{"text": "8102L3", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "#I8 AWG", "entities": [{"start": 0, "end": 7, "label": "SIZE"}], "source": "synthetic"}
+{"text": "25 mm²", "entities": [{"start": 0, "end": 6, "label": "SIZE"}], "source": "synthetic"}
+{"text": "25 AMPS", "entities": [{"start": 0, "end": 7, "label": "RATING"}], "source": "synthetic"}
+{"text": "GY", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "16 mm?", "entities": [{"start": 0, "end": 6, "label": "SIZE"}], "source": "synthetic"}
+{"text": "2591 16 AMP", "entities": [{"start": 0, "end": 4, "label": "WIRE"}, {"start": 5, "end": 11, "label": "RATING"}], "source": "synthetic"}
+{"text": "2SmmZ", "entities": [{"start": 0, "end": 5, "label": "SIZE"}], "source": "synthetic"}
+{"text": "16AMPS", "entities": [{"start": 0, "end": 6, "label": "RATING"}], "source": "synthetic"}
+{"text": "1O0 AMP", "entities": [{"start": 0, "end": 7, "label": "RATING"}], "source": "synthetic"}
+{"text": "RELEASED", "entities": [], "source": "synthetic"}
+{"text": "15 OR 30 AMP", "entities": [{"start": 0, "end": 12, "label": "RATING"}], "source": "synthetic"}
+{"text": "E447CB", "entities": [{"start": 0, "end": 6, "label": "TAG"}], "source": "synthetic"}
+{"text": "6 AMP", "entities": [{"start": 0, "end": 5, "label": "RATING"}], "source": "synthetic"}
+{"text": "TO E400DISC - 3.0 KVA 6AMP", "entities": [{"start": 22, "end": 26, "label": "RATING"}], "source": "synthetic"}
+{"text": "6887", "entities": [{"start": 0, "end": 4, "label": "WIRE"}], "source": "synthetic"}
+{"text": "6 A", "entities": [{"start": 0, "end": 3, "label": "RATING"}], "source": "synthetic"}
+{"text": "E958LT1", "entities": [{"start": 0, "end": 7, "label": "TAG"}], "source": "synthetic"}
+{"text": "RELEASED", "entities": [], "source": "synthetic"}
+{"text": "BU", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "L1", "entities": [], "source": "synthetic"}
+{"text": "6 AMP", "entities": [{"start": 0, "end": 5, "label": "RATING"}], "source": "synthetic"}
+{"text": "E157CB", "entities": [{"start": 0, "end": 6, "label": "TAG"}], "source": "synthetic"}
+{"text": "2774L3", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "16 AMPS", "entities": [{"start": 0, "end": 7, "label": "RATING"}], "source": "synthetic"}
+{"text": "YE", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "10 MM2", "entities": [{"start": 0, "end": 6, "label": "SIZE"}], "source": "synthetic"}
+{"text": "E453CB", "entities": [{"start": 0, "end": 6, "label": "TAG"}], "source": "synthetic"}
+{"text": "1748L2", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "48O V", "entities": [], "source": "synthetic"}
+{"text": "0.75 mm²", "entities": [{"start": 0, "end": 8, "label": "SIZE"}], "source": "synthetic"}
+{"text": "RELEASED", "entities": [], "source": "synthetic"}
+{"text": "8502L1", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "10 AMP5 L|", "entities": [{"start": 0, "end": 7, "label": "RATING"}], "source": "synthetic"}
+{"text": "GY 4301L2", "entities": [{"start": 0, "end": 2, "label": "COLOR"}, {"start": 3, "end": 9, "label": "WIRE"}], "source": "synthetic"}
+{"text": "YE", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "E854CB1 BN", "entities": [{"start": 0, "end": 7, "label": "TAG"}, {"start": 8, "end": 10, "label": "COLOR"}], "source": "synthetic"}
+{"text": "#12 AWG E355CB", "entities": [{"start": 0, "end": 7, "label": "SIZE"}, {"start": 8, "end": 14, "label": "TAG"}], "source": "synthetic"}
+{"text": "4736L2", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "2 OR 8AMP 5128L3", "entities": [{"start": 0, "end": 9, "label": "RATING"}, {"start": 10, "end": 16, "label": "WIRE"}], "source": "synthetic"}
+{"text": "BN", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "6 A", "entities": [{"start": 0, "end": 3, "label": "RATING"}], "source": "synthetic"}
+{"text": "152", "entities": [], "source": "synthetic"}
+{"text": "#12AWG", "entities": [{"start": 0, "end": 6, "label": "SIZE"}], "source": "synthetic"}
+{"text": "0.99 OG", "entities": [{"start": 5, "end": 7, "label": "COLOR"}], "source": "synthetic"}
+{"text": "3272", "entities": [{"start": 0, "end": 4, "label": "WIRE"}], "source": "synthetic"}
+{"text": "6AMPS", "entities": [{"start": 0, "end": 5, "label": "RATING"}], "source": "synthetic"}
+{"text": "4mm2", "entities": [{"start": 0, "end": 4, "label": "SIZE"}], "source": "synthetic"}
+{"text": "BK", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "4440", "entities": [{"start": 0, "end": 4, "label": "WIRE"}], "source": "synthetic"}
+{"text": "BKOG", "entities": [{"start": 0, "end": 4, "label": "COLOR"}], "source": "synthetic"}
+{"text": "BN 3OR 20 AMP", "entities": [{"start": 0, "end": 2, "label": "COLOR"}, {"start": 3, "end": 13, "label": "RATING"}], "source": "synthetic"}
+{"text": "35mm2", "entities": [{"start": 0, "end": 5, "label": "SIZE"}], "source": "synthetic"}
+{"text": "PE", "entities": [], "source": "synthetic"}
+{"text": "TO SUBPLATF", "entities": [], "source": "synthetic"}
+{"text": "E763DISC2", "entities": [{"start": 0, "end": 9, "label": "TAG"}], "source": "synthetic"}
+{"text": "6 AMP", "entities": [{"start": 0, "end": 5, "label": "RATING"}], "source": "synthetic"}
+{"text": "BU", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "2.5 mm²", "entities": [{"start": 0, "end": 7, "label": "SIZE"}], "source": "synthetic"}
+{"text": "4 mm²", "entities": [{"start": 0, "end": 5, "label": "SIZE"}], "source": "synthetic"}
+{"text": "4 mm2", "entities": [{"start": 0, "end": 5, "label": "SIZE"}], "source": "synthetic"}
+{"text": "6 AMP PROCFSSOR POWER T0 BE", "entities": [{"start": 0, "end": 5, "label": "RATING"}], "source": "synthetic"}
+{"text": "6422L2 2I13L1", "entities": [{"start": 0, "end": 6, "label": "WIRE"}, {"start": 7, "end": 13, "label": "WIRE"}], "source": "synthetic"}
+{"text": "987B SHEET", "entities": [{"start": 0, "end": 4, "label": "WIRE"}], "source": "synthetic"}
+{"text": "#16 AWG", "entities": [{"start": 0, "end": 7, "label": "SIZE"}], "source": "synthetic"}
+{"text": "WHOG", "entities": [{"start": 0, "end": 4, "label": "COLOR"}], "source": "synthetic"}
+{"text": "TRANSFORMER", "entities": [], "source": "synthetic"}
+{"text": "C", "entities": [], "source": "synthetic"}
+{"text": "35 MM2", "entities": [{"start": 0, "end": 6, "label": "SIZE"}], "source": "synthetic"}
+{"text": "BN", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "4716", "entities": [{"start": 0, "end": 4, "label": "WIRE"}], "source": "synthetic"}
+{"text": "E492M1", "entities": [{"start": 0, "end": 6, "label": "TAG"}], "source": "synthetic"}
+{"text": "2 0R 60 AMP", "entities": [{"start": 0, "end": 11, "label": "RATING"}], "source": "synthetic"}
+{"text": "CLAS52 WIRE ONLY.", "entities": [], "source": "synthetic"}
+{"text": "E938M2", "entities": [{"start": 0, "end": 6, "label": "TAG"}], "source": "synthetic"}
+{"text": "8195L1", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "16 mm²", "entities": [{"start": 0, "end": 6, "label": "SIZE"}], "source": "synthetic"}
+{"text": "1 MM2 4 mm²", "entities": [{"start": 0, "end": 5, "label": "SIZE"}, {"start": 6, "end": 11, "label": "SIZE"}], "source": "synthetic"}
+{"text": "AVT", "entities": [], "source": "synthetic"}
+{"text": "25 A", "entities": [{"start": 0, "end": 4, "label": "RATING"}], "source": "synthetic"}
+{"text": "MOUNTED ON 3.0KVA", "entities": [], "source": "synthetic"}
+{"text": "E241CB", "entities": [{"start": 0, "end": 6, "label": "TAG"}], "source": "synthetic"}
+{"text": "F496CB2 1mm²", "entities": [{"start": 0, "end": 7, "label": "TAG"}, {"start": 8, "end": 12, "label": "SIZE"}], "source": "synthetic"}
+{"text": "GY", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "OG 8847L2", "entities": [{"start": 0, "end": 2, "label": "COLOR"}, {"start": 3, "end": 9, "label": "WIRE"}], "source": "synthetic"}
+{"text": "WHBU", "entities": [{"start": 0, "end": 4, "label": "COLOR"}], "source": "synthetic"}
+{"text": "1.O0", "entities": [], "source": "synthetic"}
+{"text": "6 mm?", "entities": [{"start": 0, "end": 5, "label": "SIZE"}], "source": "synthetic"}
+{"text": "E521K2", "entities": [{"start": 0, "end": 6, "label": "TAG"}], "source": "synthetic"}
+{"text": "GY", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "1344L3", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "E298LT2", "entities": [{"start": 0, "end": 7, "label": "TAG"}], "source": "synthetic"}
+{"text": "3.0 KVA", "entities": [], "source": "synthetic"}
+{"text": "1mm2", "entities": [{"start": 0, "end": 4, "label": "SIZE"}], "source": "synthetic"}
+{"text": "PK 6 mm²", "entities": [{"start": 0, "end": 2, "label": "COLOR"}, {"start": 3, "end": 8, "label": "SIZE"}], "source": "synthetic"}
+{"text": "7657L1", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "MOUNTED ON TO E400DISC - 3.0 KVA", "entities": [], "source": "synthetic"}
+{"text": "E669LT", "entities": [{"start": 0, "end": 6, "label": "TAG"}], "source": "synthetic"}
+{"text": "3.0 KVA", "entities": [], "source": "synthetic"}
+{"text": "4795L3", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "4 AMP", "entities": [{"start": 0, "end": 5, "label": "RATING"}], "source": "synthetic"}
+{"text": "24VDC WH", "entities": [{"start": 6, "end": 8, "label": "COLOR"}], "source": "synthetic"}
+{"text": "E723T2 RELEASED", "entities": [{"start": 0, "end": 6, "label": "TAG"}], "source": "synthetic"}
+{"text": "2 AMP", "entities": [{"start": 0, "end": 5, "label": "RATING"}], "source": "synthetic"}
+{"text": "PK", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "GNYE E150", "entities": [{"start": 0, "end": 4, "label": "COLOR"}], "source": "synthetic"}
+{"text": "1.00 25 MM2", "entities": [{"start": 5, "end": 11, "label": "SIZE"}], "source": "synthetic"}
+{"text": "2.5 MM2", "entities": [{"start": 0, "end": 7, "label": "SIZE"}], "source": "synthetic"}
+{"text": "circuit_breaker", "entities": [], "source": "synthetic"}
+{"text": "BN", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "F150", "entities": [], "source": "synthetic"}
+{"text": "6580L3", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "L3", "entities": [], "source": "synthetic"}
+{"text": "RD", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "L2", "entities": [], "source": "synthetic"}
+{"text": "E509PWS", "entities": [{"start": 0, "end": 7, "label": "TAG"}], "source": "synthetic"}
+{"text": "C", "entities": [], "source": "synthetic"}
+{"text": "16 MM2", "entities": [{"start": 0, "end": 6, "label": "SIZE"}], "source": "synthetic"}
+{"text": "6 A AVT", "entities": [{"start": 0, "end": 3, "label": "RATING"}], "source": "synthetic"}
+{"text": "GM - STANDARD", "entities": [], "source": "synthetic"}
+{"text": "6D AMP 16 AMPS", "entities": [{"start": 0, "end": 6, "label": "RATING"}, {"start": 7, "end": 14, "label": "RATING"}], "source": "synthetic"}
+{"text": "104", "entities": [], "source": "synthetic"}
+{"text": "4 AMP 2.SMM2", "entities": [{"start": 0, "end": 5, "label": "RATING"}, {"start": 6, "end": 12, "label": "SIZE"}], "source": "synthetic"}
+{"text": "7284", "entities": [{"start": 0, "end": 4, "label": "WIRE"}], "source": "synthetic"}
+{"text": "480 V", "entities": [], "source": "synthetic"}
+{"text": "E939LT1", "entities": [{"start": 0, "end": 7, "label": "TAG"}], "source": "synthetic"}
+{"text": "GY 0.99", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "l5 OR 25 AMP I8 AWG", "entities": [{"start": 0, "end": 12, "label": "RATING"}, {"start": 13, "end": 19, "label": "SIZE"}], "source": "synthetic"}
+{"text": "Z5 mm²", "entities": [{"start": 0, "end": 6, "label": "SIZE"}], "source": "synthetic"}

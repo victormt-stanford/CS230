@@ -1,0 +1,6 @@
+﻿page,breaker,tag,rating_A,checked_A,side,wires,size,required_min,gcch_clause,status,reason
+ECS-5123-CC-BB-AA-TT_RevC_2026-04-01__p01,D000,E104DISC,100,100,line,? ? ?,,35 mm²,E.4.2,REVIEW,no size label on the line-side conductors
+ECS-5123-CC-BB-AA-TT_RevC_2026-04-01__p01,D006,E164CB,15 or 30,30,line,1041L1 1041L2 1041L3,16 mm²,6 mm²,E.4.2,PASS,16 mm² >= 6 mm² required for 30 A (E.4.2)
+ECS-5123-CC-BB-AA-TT_RevC_2026-04-01__p01,D007,E158CB,15 or 30,30,line,? ? ?,6 mm²,6 mm²,E.4.2,PASS,6 mm² >= 6 mm² required for 30 A (E.4.2)
+ECS-5123-CC-BB-AA-TT_RevC_2026-04-01__p01,D010,E152CB,15 or 30,30,line,1041L1 1041L2 1041L3,16 mm²,6 mm²,E.4.2,PASS,16 mm² >= 6 mm² required for 30 A (E.4.2)
+ECS-5123-CC-BB-AA-TT_RevC_2026-04-01__p01,D013,E170CB,15 or 30,30,line,? ? ?,6 mm²,6 mm²,E.4.2,PASS,6 mm² >= 6 mm² required for 30 A (E.4.2)

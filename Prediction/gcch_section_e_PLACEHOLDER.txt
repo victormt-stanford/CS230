@@ -1,0 +1,30 @@
+PLACEHOLDER - NOT THE REAL GCCH TEXT.
+Written to exercise section 4 until the real GCCH Section E table is available.
+Every number below is an assumption. Replace this file with the real spec text
+(copy/paste the clauses and tables, or point SPEC_PATH at the GCCH PDF).
+
+E.4 Conductors
+E.4.1 General. All power conductors shall be stranded copper, 90 C insulation, colour coded per E.5.
+
+E.4.2 Branch circuit supply conductors. Conductors tapped from the main power distribution
+to supply a branch circuit breaker (line side of the breaker) shall be not smaller than the
+size given in Table E-4.2 for the rating of the breaker they supply.
+Table E-4.2 Minimum supply conductor size
+  Breaker rating up to 15 A     2.5 mm2 (14 AWG)
+  Breaker rating up to 30 A     6 mm2 (10 AWG)
+  Breaker rating up to 60 A     16 mm2 (6 AWG)
+  Breaker rating up to 100 A    35 mm2 (2 AWG)
+
+E.4.3 Load conductors. Conductors protected by a circuit breaker (load side) shall have an
+ampacity not less than the breaker rating and shall not be smaller than Table E-4.3.
+Table E-4.3 Minimum load conductor size
+  Breaker rating up to 6 A      0.75 mm2 (18 AWG)
+  Breaker rating up to 10 A     1.5 mm2 (16 AWG)
+  Breaker rating up to 15 A     2.5 mm2 (14 AWG)
+  Breaker rating up to 20 A     4 mm2 (12 AWG)
+  Breaker rating up to 30 A     6 mm2 (10 AWG)
+  Breaker rating up to 40 A     10 mm2 (8 AWG)
+  Breaker rating up to 60 A     16 mm2 (6 AWG)
+
+E.5 Conductor colours
+E.5.1 480 VAC power conductors shall be black (BK). Protective earth conductors shall be green/yellow (GNYE).

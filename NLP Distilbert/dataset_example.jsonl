@@ -1,0 +1,23 @@
+{"text": "40 AMPS", "entities": [{"start": 0, "end": 7, "label": "RATING"}], "source": "synthetic"}
+{"text": "E351 E733T2", "entities": [{"start": 5, "end": 11, "label": "TAG"}], "source": "synthetic"}
+{"text": "SHEET", "entities": [], "source": "synthetic"}
+{"text": "3660", "entities": [{"start": 0, "end": 4, "label": "WIRE"}], "source": "synthetic"}
+{"text": "EZ26M 1.00", "entities": [{"start": 0, "end": 5, "label": "TAG"}], "source": "synthetic"}
+{"text": "BU", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "synthetic"}
+{"text": "ABSENCE OF VOLTAGE TESTER", "entities": [], "source": "synthetic"}
+{"text": "E795CB", "entities": [{"start": 0, "end": 6, "label": "TAG"}], "source": "synthetic"}
+{"text": "3828L1", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "synthetic"}
+{"text": "2 AMP", "entities": [{"start": 0, "end": 5, "label": "RATING"}], "source": "synthetic"}
+{"text": "circuit_breaker 480V", "entities": [], "source": "synthetic"}
+{"text": "#10 AWG", "entities": [{"start": 0, "end": 7, "label": "SIZE"}], "source": "synthetic"}
+{"text": "E17OCB", "entities": [{"start": 0, "end": 6, "label": "TAG"}], "source": "ECS-5123_p01_right"}
+{"text": "1041L2", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "ECS-5123_p01_right"}
+{"text": "EK", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "ECS-5123_p01_right"}
+{"text": "BK 1,00", "entities": [{"start": 0, "end": 2, "label": "COLOR"}], "source": "ECS-5123_p01_right"}
+{"text": "1701L2", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "ECS-5123_p01_right"}
+{"text": "1701L3", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "ECS-5123_p01_right"}
+{"text": "1041L3", "entities": [{"start": 0, "end": 6, "label": "WIRE"}], "source": "ECS-5123_p01_right"}
+{"text": "15 OR 30 AMP", "entities": [{"start": 0, "end": 12, "label": "RATING"}], "source": "ECS-5123_p01_right"}
+{"text": "E351", "entities": [], "source": "ECS-5123_p01_right"}
+{"text": "mm?", "entities": [], "source": "ECS-5123_p01_right"}
+{"text": "ON THE LOAD SIDE OF E1O4DISC.", "entities": [], "source": "ECS-5123_p01_right"}

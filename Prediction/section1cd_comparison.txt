@@ -1,0 +1,16 @@
+
+=== BiLSTM (1c): 41 labels, regex 41, agree 41
+
+=== tiny DistilBERT (1d, NOT pretrained): 41 labels, regex 41, agree 41
+OCR text         | regex (section 1)      | BiLSTM (1c)            | tiny DistilBERT (1d)
+EFS8CB           | -                      | -                      | -
+6mm?             | size=6.0               | size=6.0               | size=6.0
+15 0R 30 AMP     | -                      | rating=[15.0, 30.0]    | rating=[15.0, 30.0]
+1O41L1           | -                      | wire_number=1041L1     | wire_number=1041L1
+E1O4DISC         | tag=E104DISC           | tag=E104DISC           | tag=E104DISC
+#14AWG           | size=14                | size=14                | size=14
+16 mm² BK        | -                      | size=16.0; color=BK    | size=16.0; color=BK
+E400             | -                      | -                      | -
+PE BAR           | -                      | -                      | -
+1521Ll           | -                      | wire_number=1521L1     | wire_number=1521L1
+3O AMP           | -                      | rating=[30.0]          | rating=[30.0]
